@@ -15,13 +15,13 @@ export const ExclusiveShowcase: React.FC<ExclusiveShowcaseProps> = () => {
 
   const views = [
     {
-      id: 'nike-hoodie-front',
-      image: '/assets/shop/nike-hoddie/front.webp',
+      id: 'exclusive-front',
+      image: '/assets/shop/women-bodysuit-z9/front.jpg',
       alt: t.home.exclusiveFrontAlt,
     },
     {
-      id: 'nike-hoodie-back',
-      image: '/assets/shop/nike-hoddie/back.webp',
+      id: 'exclusive-back',
+      image: '/assets/shop/women-bodysuit-z9/back.jpg',
       alt: t.home.exclusiveBackAlt,
     },
   ];

@@ -8,7 +8,7 @@ import { useStore } from '@/context/StoreContext';
 const BANNER_IMAGES = [
   'https://cdn.cardecal.eu/vb-creative/img1.png',
   'https://cdn.cardecal.eu/vb-creative/img3542346%20436%206345.png',
-  'https://cdn.cardecal.eu/vb-creative/img2.png',
+  'https://cdn.cardecal.eu/vb-creative/img10241.png',
 ] as const;
 
 export const ProUpgradeBanner: React.FC = () => {

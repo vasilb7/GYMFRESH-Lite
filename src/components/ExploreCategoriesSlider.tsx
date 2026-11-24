@@ -56,7 +56,7 @@ const CATEGORY_SLIDES: CategorySlideItem[] = [
   {
     id: 'cat-slide-outerwear',
     href: '#trending-now',
-    image: '/assets/banners/how_do_you_train/men/promo-models-1.jpg',
+    image: '/assets/banners/how_do_you_train/men/promo-models-1.webp',
     labelKey: 'outerwear',
   },
 ];

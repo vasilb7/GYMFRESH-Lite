@@ -114,13 +114,13 @@ export const MobileMenu: React.FC<MobileMenuProps> = ({ isOpen, onClose }) => {
       {
         id: 'sale-women',
         label: t.mobileMenu.banners.saleWomen,
-        image: '/assets/burger-menu/a1.gif',
+        image: '/assets/burger-menu/a1.mp4',
         href: '/shop?sort=price-low',
       },
       {
         id: 'sale-men',
         label: t.mobileMenu.banners.saleMen,
-        image: '/assets/burger-menu/b2.gif',
+        image: '/assets/burger-menu/b2.mp4',
         href: '/shop?sort=price-low',
       },
     ],
@@ -142,13 +142,13 @@ export const MobileMenu: React.FC<MobileMenuProps> = ({ isOpen, onClose }) => {
       {
         id: 'men-lifting',
         label: t.mobileMenu.banners.menLifting,
-        image: '/assets/burger-menu/m1.gif',
+        image: '/assets/burger-menu/m1.mp4',
         href: '/shop?category=Tops+%26+Tanks',
       },
       {
         id: 'men-conditioning',
         label: t.mobileMenu.banners.menConditioning,
-        image: '/assets/burger-menu/m2.gif',
+        image: '/assets/burger-menu/m2.mp4',
         href: '/shop?collection=Vengeance',
       },
     ],
@@ -156,13 +156,13 @@ export const MobileMenu: React.FC<MobileMenuProps> = ({ isOpen, onClose }) => {
       {
         id: 'acc-bags',
         label: t.mobileMenu.banners.accBags,
-        image: '/assets/burger-menu/z1.gif',
+        image: '/assets/burger-menu/z1.mp4',
         href: '/shop',
       },
       {
         id: 'acc-essentials',
         label: t.mobileMenu.banners.accEssentials,
-        image: '/assets/burger-menu/z2.gif',
+        image: '/assets/burger-menu/z2.mp4',
         href: '/shop',
       },
     ],
@@ -485,13 +485,26 @@ export const MobileMenu: React.FC<MobileMenuProps> = ({ isOpen, onClose }) => {
                   key={banner.id} onClick={handleLockedProAction}
                   className="relative w-full aspect-[16/9] overflow-hidden bg-black block rounded-none focus:outline-none"
                 >
-                  <Image
-                    src={banner.image}
-                    alt={banner.label}
-                    fill
-                    sizes="(max-width: 1279px) 90vw, 420px"
-                    className="object-cover object-center"
-                  />
+                  {banner.image.endsWith('.mp4') ? (
+                    <video
+                      src={banner.image}
+                      autoPlay
+                      loop
+                      muted
+                      playsInline
+                      preload="metadata"
+                      aria-label={banner.label}
+                      className="w-full h-full object-cover object-center"
+                    />
+                  ) : (
+                    <Image
+                      src={banner.image}
+                      alt={banner.label}
+                      fill
+                      sizes="(max-width: 1279px) 90vw, 420px"
+                      className="object-cover object-center"
+                    />
+                  )}
                   <div
                     aria-hidden="true"
                     className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/15 to-transparent"

@@ -249,7 +249,7 @@ export const WAIT_THERES_MORE_DATA: Record<MoreTabKey, MorePromoCard[]> = {
     },
     {
       id: 'more-trending-4',
-      image: '/assets/banners/wait_theres_more/trending/4.gif',
+      image: '/assets/banners/wait_theres_more/trending/4.mp4',
       title: 'Monochrome Match Sets',
       description: 'Pair seamless crops, long sleeves, and sculpted shorts in coordinated tones.',
       linkCategory: 'shop',

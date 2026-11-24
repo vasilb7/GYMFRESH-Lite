@@ -104,16 +104,29 @@ export const WaitTheresMore: React.FC<WaitTheresMoreProps> = ({ onSelectCategory
             className="w-[76vw] max-w-[340px] min-w-[260px] sm:w-[44vw] sm:max-w-none md:w-[calc((100%-24px)/2)] md:min-w-[calc((100%-24px)/2)] md:max-w-[calc((100%-24px)/2)] lg:w-[calc((100%-48px)/3)] lg:min-w-[calc((100%-48px)/3)] lg:max-w-[calc((100%-48px)/3)] shrink-0 snap-start flex flex-col cursor-pointer"
           >
             <div className="relative w-full aspect-[481/601] bg-[#F4F4F5] overflow-hidden select-none">
-              <Image
-                src={card.image}
-                alt={card.title}
-                fill
-                sizes="(max-width: 639px) 76vw, (max-width: 767px) 44vw, (max-width: 1023px) 48vw, 32vw"
-                className="object-cover object-center"
-                onError={(e) => {
-                  e.currentTarget.style.display = 'none';
-                }}
-              />
+              {card.image.endsWith('.mp4') ? (
+                <video
+                  src={card.image}
+                  autoPlay
+                  loop
+                  muted
+                  playsInline
+                  preload="metadata"
+                  aria-label={card.title}
+                  className="w-full h-full object-cover object-center"
+                />
+              ) : (
+                <Image
+                  src={card.image}
+                  alt={card.title}
+                  fill
+                  sizes="(max-width: 639px) 76vw, (max-width: 767px) 44vw, (max-width: 1023px) 48vw, 32vw"
+                  className="object-cover object-center"
+                  onError={(e) => {
+                    e.currentTarget.style.display = 'none';
+                  }}
+                />
+              )}
             </div>
 
             <div className="pt-3 sm:pt-4 flex flex-col">

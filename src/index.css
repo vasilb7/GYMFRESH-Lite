@@ -1,0 +1,685 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Gymfresh Web Sans";
+  src: url("/fonts/gymfresh_web/Gymfresh_web-SansRegular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Gymfresh Web Sans";
+  src: url("/fonts/gymfresh_web/Gymfresh_web-SansMedium.ttf") format("truetype");
+  font-weight: 500 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Gymfresh Web Sans";
+  src: url("/fonts/gymfresh_web/Gymfresh_web-SansBold.ttf") format("truetype");
+  font-weight: 700 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Gymfresh Web Display";
+  src: url("/fonts/gymfresh_web/Gymfresh_web-DisplayMedium.ttf") format("truetype");
+  font-weight: 400 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Gymfresh Web Display";
+  src: url("/fonts/gymfresh_web/Gymfresh_web-DisplayBold.ttf") format("truetype");
+  font-weight: 600 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Gymfresh Web Display";
+  src: url("/fonts/gymfresh_web/Gymfresh_web-DisplayBlack.ttf") format("truetype");
+  font-weight: 800 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "GymFresh Sans";
+  src: url("/fonts/gymfresh/GymFresh-SansRegular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "GymFresh Sans";
+  src: url("/fonts/gymfresh/GymFresh-SansMedium.ttf") format("truetype");
+  font-weight: 500 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "GymFresh Sans";
+  src: url("/fonts/gymfresh/GymFresh-SansBold.ttf") format("truetype");
+  font-weight: 700 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "GymFresh Display";
+  src: url("/fonts/gymfresh/GymFresh-DisplayBold.ttf") format("truetype");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "GymFresh Display";
+  src: url("/fonts/gymfresh/GymFresh-DisplayBlack.ttf") format("truetype");
+  font-weight: 800 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@theme inline {
+  --font-sans: var(--font-active-sans);
+  --font-display: var(--font-active-display);
+}
+
+:root,
+html[data-font-theme="gymfresh_web"] {
+  --font-active-sans: "Gymfresh Web Sans", var(--font-nunito), 'Nunito', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-active-display: "Gymfresh Web Display", "Gymfresh Web Sans", var(--font-nunito), 'Nunito', system-ui, sans-serif;
+  --font-sans: var(--font-active-sans);
+}
+
+html[data-font-theme="gymfresh"] {
+  --font-active-sans: "GymFresh Sans", var(--font-nunito), 'Nunito', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-active-display: "GymFresh Display", "GymFresh Sans", var(--font-nunito), 'Nunito', system-ui, sans-serif;
+  --font-sans: var(--font-active-sans);
+}
+
+html[data-font-theme="legacy"] {
+  --font-active-sans: var(--font-nunito), 'Nunito', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-active-display: var(--font-nunito), 'Nunito', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-sans: var(--font-active-sans);
+}
+
+:root {
+  --background: #ffffff;
+  --foreground: #111111;
+  --primary: #111111;
+  --primary-foreground: #ffffff;
+  --secondary: #f5f5f5;
+  --secondary-foreground: #111111;
+  --accent: #262626;
+  --accent-foreground: #ffffff;
+  --muted: #f4f4f5;
+  --muted-foreground: #71717a;
+  --border: #e4e4e7;
+  --radius: 0px;
+  --store-header-offset: 150px;
+}
+
+@media (min-width: 768px) {
+  :root {
+    --store-header-offset: 155px;
+  }
+}
+
+html.header-hidden {
+  --store-header-offset: 0px;
+}
+
+*::selection {
+  background-color: Highlight !important;
+  color: HighlightText !important;
+}
+
+*::-moz-selection {
+  background-color: Highlight !important;
+  color: HighlightText !important;
+}
+
+/* Isolate scroll chaining only on actual dialog scroll containers, never on overflow-hidden descendants */
+[role="dialog"][aria-modal="true"],
+[data-dialog-scroll="true"] {
+  overscroll-behavior: contain;
+}
+
+[role="dialog"][aria-modal="true"] {
+  scroll-padding-bottom: 220px;
+}
+
+html.modal-scroll-locked {
+  overflow: hidden !important;
+  scrollbar-gutter: auto !important;
+  overscroll-behavior: none !important;
+}
+
+@keyframes skeletonShimmer {
+  0% {
+    background-position: 200% 0;
+  }
+
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+.skeleton-shimmer {
+  background-color: #e4e4e7;
+  background-image: linear-gradient(90deg,
+      #e4e4e7 0%,
+      #f1f1f3 45%,
+      #e4e4e7 90%);
+  background-size: 200% 100%;
+  animation: skeletonShimmer 1.4s ease-in-out infinite;
+}
+
+@keyframes announcementSlotIn {
+  0% {
+    transform: translateY(100%);
+  }
+
+  100% {
+    transform: translateY(0%);
+  }
+}
+
+@keyframes announcementSlotOut {
+  0% {
+    transform: translateY(0%);
+  }
+
+  100% {
+    transform: translateY(-100%);
+  }
+}
+
+.announcement-slot-in {
+  animation: announcementSlotIn 500ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.announcement-slot-out {
+  animation: announcementSlotOut 500ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .announcement-slot-in,
+  .announcement-slot-out {
+    animation: none;
+  }
+}
+
+@layer base {
+  html {
+    overflow-y: scroll;
+    scrollbar-gutter: stable;
+    overflow-anchor: none;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #ffffff;
+    color: #000000;
+    overflow-anchor: none;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  /* Ensure legacy font-['Nunito',sans-serif] utility classes seamlessly adopt active web typography unless switched to legacy */
+  html:not([data-font-theme="legacy"]) [class*="Nunito"] {
+    font-family: var(--font-sans) !important;
+  }
+
+  /* Use Display face strictly on hero h1, large banner/section h2, footer headline, and .font-display — keep small 12px-15px cards/drawers in crisp 14px UI Sans matching gymshark.com */
+  html[data-font-theme="gymfresh_web"] h1,
+  html[data-font-theme="gymfresh_web"] footer h3,
+  html[data-font-theme="gymfresh_web"] .font-display,
+  html[data-font-theme="gymfresh_web"] :is(main section h2, h2.text-2xl, h2.text-3xl, h2.text-4xl, h2.text-5xl),
+  html[data-font-theme="gymfresh"] h1,
+  html[data-font-theme="gymfresh"] footer h3,
+  html[data-font-theme="gymfresh"] .font-display {
+    font-family: var(--font-display) !important;
+    letter-spacing: 0.02em;
+  }
+
+  /* Clear virtual keyboards when input fields are focused */
+  input,
+  textarea,
+  select {
+    scroll-margin-top: 96px;
+    scroll-margin-bottom: 220px;
+  }
+
+  a:focus-visible,
+  button:focus-visible,
+  [role="button"]:focus-visible,
+  [role="option"]:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline: 2px solid #000000;
+    outline-offset: 2px;
+  }
+
+  a:focus-visible,
+  button:focus-visible:not([aria-pressed]) {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+}
+
+.sidebar-scroll {
+  overscroll-behavior: contain;
+}
+
+.auth-input-group {
+  position: relative;
+  width: 100%;
+  margin-top: 14px;
+}
+
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+input:-webkit-autofill:active,
+textarea:-webkit-autofill,
+textarea:-webkit-autofill:hover,
+textarea:-webkit-autofill:focus,
+textarea:-webkit-autofill:active,
+select:-webkit-autofill,
+select:-webkit-autofill:hover,
+select:-webkit-autofill:focus,
+select:-webkit-autofill:active,
+input:autofill,
+textarea:autofill,
+select:autofill {
+  -webkit-box-shadow: 0 0 0 1000px #ffffff inset !important;
+  box-shadow: 0 0 0 1000px #ffffff inset !important;
+  -webkit-text-fill-color: #111111 !important;
+  caret-color: #111111;
+  background-color: #ffffff !important;
+  transition: background-color 999999s ease-in-out 0s;
+}
+
+.auth-input {
+  font-size: 14px;
+  height: 42px;
+  line-height: 20px;
+  padding: 10px 10px 10px 2px;
+  display: block;
+  width: 100%;
+  border: none;
+  border-bottom: 1px solid #d4d4d8;
+  background: transparent;
+  color: #000000;
+  border-radius: 0;
+  box-sizing: border-box;
+}
+
+/* Keyframes trigger CSS animationStart so JS can detect browser autofill */
+@keyframes onAutoFillStart {
+  from {
+  }
+
+  to {
+  }
+}
+
+@keyframes onAutoFillCancel {
+  from {
+  }
+
+  to {
+  }
+}
+
+.auth-input:-webkit-autofill {
+  animation-name: onAutoFillStart;
+  -webkit-box-shadow: 0 0 0 1000px #ffffff inset !important;
+  -webkit-text-fill-color: #000000 !important;
+  box-shadow: 0 0 0 1000px #ffffff inset !important;
+  transition: background-color 5000s ease-in-out 0s;
+}
+
+.auth-input:not(:-webkit-autofill) {
+  animation-name: onAutoFillCancel;
+}
+
+.auth-input:autofill {
+  -webkit-box-shadow: 0 0 0 1000px #ffffff inset !important;
+  -webkit-text-fill-color: #000000 !important;
+  box-shadow: 0 0 0 1000px #ffffff inset !important;
+}
+
+.auth-input-password {
+  letter-spacing: 0.28em !important;
+  font-weight: 700 !important;
+  color: #000000 !important;
+  height: 42px !important;
+  line-height: 20px !important;
+  font-size: 16px !important;
+  box-sizing: border-box !important;
+}
+
+.auth-input-password::placeholder {
+  letter-spacing: normal !important;
+  font-size: 14px !important;
+  font-weight: normal !important;
+}
+
+.auth-input:focus {
+  outline: none;
+}
+
+.auth-label {
+  color: #52525b;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  position: absolute;
+  pointer-events: none;
+  left: 2px;
+  top: 12px;
+  line-height: 18px;
+  transition: 0.2s ease all;
+}
+
+/* Floating label trigger: focused, non-empty, autofilled, or explicit class */
+.auth-input:focus~.auth-label,
+.auth-input:not(:placeholder-shown)~.auth-label,
+.auth-input:-webkit-autofill~.auth-label,
+.auth-input:autofill~.auth-label,
+.auth-label.auth-label-floating,
+.auth-label-floating {
+  top: -16px !important;
+  font-size: 10px !important;
+  color: #000000 !important;
+}
+
+.auth-bar {
+  position: relative;
+  display: block;
+  width: 100%;
+}
+
+.auth-bar:before,
+.auth-bar:after {
+  content: '';
+  height: 2px;
+  width: 0;
+  bottom: 0px;
+  position: absolute;
+  background: #000000;
+  transition: 0.2s ease all;
+}
+
+.auth-bar:before {
+  left: 50%;
+}
+
+.auth-bar:after {
+  right: 50%;
+}
+
+.auth-input:focus~.auth-bar:before,
+.auth-input:focus~.auth-bar:after {
+  width: 50%;
+}
+
+/* Full-width underline specifically for Phone Input group, placed exactly on the bottom border */
+.auth-bar-full {
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  pointer-events: none;
+}
+
+.auth-bar-full:before,
+.auth-bar-full:after {
+  content: '';
+  height: 2px;
+  width: 0;
+  bottom: 0px;
+  position: absolute;
+  background: #000000;
+  transition: 0.25s ease all;
+}
+
+.auth-bar-full:before {
+  left: 50%;
+}
+
+.auth-bar-full:after {
+  right: 50%;
+}
+
+.auth-bar-full.active:before,
+.auth-bar-full.active:after,
+.auth-input-group:focus-within .auth-bar-full:before,
+.auth-input-group:focus-within .auth-bar-full:after {
+  width: 50%;
+}
+
+.auth-highlight {
+  position: absolute;
+  height: 60%;
+  width: 100px;
+  top: 25%;
+  left: 0;
+  pointer-events: none;
+  opacity: 0.5;
+}
+
+.auth-input:focus~.auth-highlight {
+  animation: authInputHighlighter 0.3s ease;
+}
+
+@keyframes authInputHighlighter {
+  from {
+    background: #000000;
+  }
+
+  to {
+    width: 0;
+    background: transparent;
+  }
+}
+
+@keyframes aboutMarquee {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.about-marquee-track {
+  display: flex;
+  width: max-content;
+  animation: aboutMarquee 45s linear infinite;
+  will-change: transform;
+}
+
+.about-marquee-wrapper:hover .about-marquee-track {
+  animation-play-state: paused;
+}
+
+.vb-floating-input:-webkit-autofill,
+.vb-floating-input:-webkit-autofill:hover,
+.vb-floating-input:-webkit-autofill:focus,
+.vb-floating-input:-webkit-autofill:active,
+.vb-floating-input:autofill,
+.vb-floating-input:autofill:hover,
+.vb-floating-input:autofill:focus {
+  -webkit-box-shadow: 0 0 0 1000px #ffffff inset !important;
+  box-shadow: 0 0 0 1000px #ffffff inset !important;
+  -webkit-text-fill-color: #3f3f3f !important;
+  caret-color: #3f3f3f;
+  background-color: #ffffff !important;
+  transition: background-color 999999s ease-in-out 0s;
+}
+
+.vb-autofill-zinc:-webkit-autofill,
+.vb-autofill-zinc:-webkit-autofill:hover,
+.vb-autofill-zinc:-webkit-autofill:focus,
+.vb-autofill-zinc:-webkit-autofill:active,
+.vb-autofill-zinc:autofill {
+  -webkit-box-shadow: 0 0 0 1000px #f4f4f5 inset !important;
+  box-shadow: 0 0 0 1000px #f4f4f5 inset !important;
+  -webkit-text-fill-color: #111111 !important;
+  caret-color: #111111;
+  background-color: #f4f4f5 !important;
+  transition: background-color 999999s ease-in-out 0s;
+}
+
+.vb-floating-input-dark:-webkit-autofill,
+.vb-floating-input-dark:-webkit-autofill:hover,
+.vb-floating-input-dark:-webkit-autofill:focus,
+.vb-floating-input-dark:-webkit-autofill:active,
+.vb-floating-input-dark:autofill {
+  -webkit-box-shadow: 0 0 0 1000px transparent inset !important;
+  box-shadow: 0 0 0 1000px transparent inset !important;
+  -webkit-text-fill-color: #ffffff !important;
+  caret-color: #ffffff;
+  background-color: transparent !important;
+  transition: background-color 999999s ease-in-out 0s;
+}
+
+/* Keep floating date fields visually clean while empty and unfocused so placeholder text never collides */
+input[type='date'].vb-floating-date-empty:not(:focus)::-webkit-datetime-edit,
+input[type='date'].vb-floating-date-empty:not(:focus)::-webkit-datetime-edit-fields-wrapper {
+  opacity: 0;
+}
+
+input[type='date'].vb-floating-date-empty:not(:focus)::-webkit-calendar-picker-indicator {
+  opacity: 0;
+}
+
+/* Global Accessibility Preferences controlled by AccessibilityWidget */
+html {
+  font-size: calc(100% * var(--a11y-font-scale, 1));
+}
+
+html.a11y-invert,
+html.a11y-grayscale,
+html.a11y-high-contrast {
+  --a11y-filter-invert: 0;
+  --a11y-filter-gray: 0;
+  --a11y-filter-contrast: 1;
+}
+
+html.a11y-invert {
+  --a11y-filter-invert: 1;
+  background-color: #ffffff;
+}
+
+html.a11y-grayscale {
+  --a11y-filter-gray: 1;
+}
+
+html.a11y-high-contrast {
+  --a11y-filter-contrast: 1.35;
+}
+
+html.a11y-invert,
+html.a11y-grayscale,
+html.a11y-high-contrast {
+  filter: invert(var(--a11y-filter-invert)) grayscale(var(--a11y-filter-gray))
+    contrast(var(--a11y-filter-contrast));
+}
+
+html.a11y-highlight-headings :where(h1, h2, h3, h4, h5, h6):not([data-a11y-widget] *) {
+  outline: 2px solid #4455e3 !important;
+  outline-offset: 4px !important;
+  background-color: rgba(68, 85, 227, 0.08) !important;
+}
+
+html[data-a11y-spacing]:not([data-a11y-spacing='0']) body *:not([data-a11y-widget], [data-a11y-widget] *, svg, svg *) {
+  letter-spacing: var(--a11y-letter-spacing, 0em) !important;
+}
+
+html[data-a11y-leading]:not([data-a11y-leading='0'])
+  body
+  :where(p, span, a, li, label, h1, h2, h3, h4, h5, h6, button, td, th, dt, dd):not(
+    [data-a11y-widget] *
+  ) {
+  line-height: var(--a11y-line-height, normal) !important;
+}
+
+html.a11y-large-cursor,
+html.a11y-large-cursor *,
+html.a11y-large-cursor *::before,
+html.a11y-large-cursor *::after,
+html.a11y-large-cursor *:hover,
+html.a11y-large-cursor *:focus,
+html.a11y-large-cursor *:active,
+html.a11y-large-cursor *:disabled,
+html.a11y-large-cursor [role='dialog'],
+html.a11y-large-cursor [role='dialog'] *,
+html.a11y-large-cursor [role='menu'],
+html.a11y-large-cursor [role='menu'] *,
+html.a11y-large-cursor a,
+html.a11y-large-cursor button,
+html.a11y-large-cursor input,
+html.a11y-large-cursor select,
+html.a11y-large-cursor textarea,
+html.a11y-large-cursor label {
+  cursor: var(
+    --a11y-large-cursor,
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='48' viewBox='0 0 24 24'%3E%3Cpath d='M4 2l14 10.5-6.2 1.2 3.3 6.8-2.4 1.1-3.3-6.8L4 19.5V2z' fill='%23111111' stroke='%23FFFFFF' stroke-width='1.8' stroke-linejoin='round'/%3E%3C/svg%3E")
+      6 3,
+    auto
+  ) !important;
+}
+
+html.a11y-underline-links a {
+  text-decoration: underline !important;
+  text-underline-offset: 3px !important;
+  text-decoration-thickness: 1.5px !important;
+}
+
+html.a11y-highlight-focus :where(a, button, input, select, textarea, [tabindex], [role='button'], [role='switch'], [role='menuitem']):focus,
+html.a11y-highlight-focus :where(a, button, input, select, textarea, [tabindex], [role='button'], [role='switch'], [role='menuitem']):focus-visible {
+  outline: 3px solid #4455e3 !important;
+  outline-offset: 3px !important;
+}
+
+html.a11y-dyslexia-font
+  body
+  :where(p, span, a, li, label, h1, h2, h3, h4, h5, h6, button, td, th, dt, dd):not(
+    [data-a11y-widget] *
+  ) {
+  font-family: Arial, Verdana, 'Nunito', sans-serif !important;
+  letter-spacing: 0.04em !important;
+  word-spacing: 0.16em !important;
+}
+
+html.a11y-reduce-motion *,
+html.a11y-reduce-motion *::before,
+html.a11y-reduce-motion *::after {
+  animation-duration: 0.001ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.001ms !important;
+  scroll-behavior: auto !important;
+}
+
+@media (pointer: fine) {
+  [data-dialog-backdrop="true"] {
+    cursor: none !important;
+  }
+}

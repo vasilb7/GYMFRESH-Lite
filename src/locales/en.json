@@ -1,0 +1,1491 @@
+{
+  "brand": {
+    "name": "GYMFRESH",
+    "tagline": "Engineered Training Apparel & Lifestyle"
+  },
+  "common": {
+    "currencySymbol": "$",
+    "addToBag": "Add to Bag",
+    "buyItNow": "Buy It Now",
+    "selectSize": "Select Size",
+    "availableColor": "Available Color",
+    "availableSize": "Available Size",
+    "quantity": "Quantity",
+    "addToWishlist": "Add to Wishlist",
+    "removeFromWishlist": "Remove from Wishlist",
+    "outOfStock": "Out of Stock",
+    "inStock": "In Stock",
+    "shopNow": "Shop Now",
+    "discover": "Discover",
+    "viewAll": "View All",
+    "learnMore": "Learn More",
+    "backToShop": "Back to Shop",
+    "itemsAvailable": "{count} items available",
+    "freeShippingBanner": "Free express delivery on orders over {amount}",
+    "returnsPolicy": "30 days easy returns and size exchanges"
+  },
+  "nav": {
+    "shop": "Shop",
+    "about": "About",
+    "faq": "FAQ",
+    "contact": "Contact",
+    "searchPlaceholder": "What are you looking for?",
+    "yourOrders": "Your Orders",
+    "paymentDetails": "Payment Details",
+    "help": "Help",
+    "profileSecurity": "Profile & Security",
+    "wishlist": "Wishlist",
+    "settings": "Settings",
+    "signOut": "Sign Out",
+    "signIn": "Sign In"
+  },
+  "mobileMenu": {
+    "tabs": {
+      "sale": "Sale",
+      "women": "Women",
+      "men": "Men",
+      "accessories": "Accessories"
+    },
+    "utility": {
+      "accessibility": "Accessibility Statement",
+      "help": "Help",
+      "emailSignUp": "Email Sign Up",
+      "blog": "Blog"
+    },
+    "selectRegion": "Region & Currency",
+    "selectLanguage": "Language",
+    "closeMenu": "Close menu",
+    "banners": {
+      "saleWomen": "BEST OF SALE",
+      "saleMen": "BEST OF SALE",
+      "womenDrops": "NEW DROPS",
+      "womenSets": "STUDIO SETS",
+      "menLifting": "LIFTING CLUB",
+      "menConditioning": "CONDITIONING",
+      "accBags": "TRAINING BAGS",
+      "accEssentials": "ESSENTIALS"
+    },
+    "categories": {
+      "saleWTitle": "Women's Sale",
+      "saleWAll": "All Women's Sale",
+      "saleWBodysuits": "Bodysuits Sale",
+      "saleWLeggings": "Leggings Sale",
+      "saleWBras": "Sports Bras Sale",
+      "saleMTitle": "Men's Sale",
+      "saleMAll": "All Men's Sale",
+      "saleMTops": "Tops & Tanks Sale",
+      "saleMShorts": "Shorts Sale",
+      "saleMHoodies": "Hoodies & Jackets Sale",
+      "saleATitle": "Accessories Sale",
+      "saleAAll": "All Sale Deals",
+      "saleASets": "Value Sets",
+      "womenAllTitle": "All Women's",
+      "womenAllShop": "Shop All Products",
+      "womenNewArrivals": "New Arrivals",
+      "womenBodysuitsTitle": "Bodysuits & Unitards",
+      "womenBodysuitsAll": "All Bodysuits",
+      "womenSoftsense": "SoftSense Collection",
+      "womenSculpt": "Sculpt Collection",
+      "womenLeggingsTitle": "Leggings & Shorts",
+      "womenHighLeggings": "High-Waisted Leggings",
+      "womenShorts": "Training Shorts",
+      "womenBrasTitle": "Sports Bras & Sets",
+      "womenBras": "Sports Bras",
+      "womenSets": "Training Sets",
+      "menAllTitle": "All Men's",
+      "menAllShop": "Shop All Gear",
+      "menVengeance": "Vengeance Capsule",
+      "menTopsTitle": "Tops & Tanks",
+      "menTopsAll": "All Tops & Tanks",
+      "menOversized": "Oversized Pump Tees",
+      "menShortsTitle": "Shorts & Outerwear",
+      "menShorts": "Training Shorts",
+      "menHoodies": "Hoodies & Jackets",
+      "accAllTitle": "All Accessories & Sets",
+      "accFullCatalog": "Full Catalog",
+      "accTrainingSets": "Training Sets",
+      "accNewDrops": "New Drops"
+    },
+    "signedOutTitle": "Signed out",
+    "signedOutBody": "You have signed out of your account.",
+    "regionCaption": "Store & Currency",
+    "languageCaption": "Language"
+  },
+  "trust": {
+    "shippingOver": "SHIPPING OVER {amount}",
+    "returns": "30 DAY FREE RETURNS",
+    "secureCheckout": "SECURE CHECKOUT",
+    "happyCustomers": "10M+ HAPPY CUSTOMERS"
+  },
+  "footer": {
+    "officialStore": "GymFresh",
+    "slogan": "TRAIN HARDER. RECOVER FASTER.",
+    "shopHeading": "Shop",
+    "allProducts": "All Products",
+    "trainingSets": "Training Sets",
+    "leggings": "Leggings",
+    "sportsBras": "Sports Bras",
+    "bodysuits": "Bodysuits",
+    "helpHeading": "Help & Support",
+    "faq": "FAQ",
+    "shippingDelivery": "Shipping & Delivery",
+    "returnsExchanges": "Returns & Exchanges",
+    "trackOrder": "Track Order",
+    "contactUs": "Contact Us",
+    "companyHeading": "Company",
+    "aboutBrand": "About GymFresh",
+    "myAccount": "My Account",
+    "wishlist": "Wishlist",
+    "termsOfSale": "Terms of Sale",
+    "privacyPolicy": "Privacy Policy",
+    "contactHeading": "Contact",
+    "email": "Email",
+    "phone": "Phone",
+    "hours": "Hours",
+    "newsletterHeading": "Newsletter",
+    "newsletterSubtitle": "Sign up for our newsletter to get 10% off and early access to exclusive drops.",
+    "emailAddress": "Email address",
+    "subscribed": "✓ Thank you for subscribing! Check your inbox.",
+    "copyright": "© 2026 GYMFRESH LTD / ALL RIGHTS RESERVED",
+    "shippingReturns": "Shipping & Returns",
+    "createdBy": "Template created by VB CREATIVE"
+  },
+  "pdp": {
+    "breadcrumbHome": "Home",
+    "breadcrumbShop": "Shop",
+    "reviewsFrom": "({rating} from {count} Reviews)",
+    "skuLabel": "SKU",
+    "tagsLabel": "Tags",
+    "fitLabel": "Fit",
+    "shareLabel": "Share",
+    "selectSizeTitle": "Select a size",
+    "sizeGuideLabel": "Size Guide",
+    "tabs": {
+      "details": "Details",
+      "reviews": "Reviews",
+      "care": "Delivery & Care"
+    },
+    "detailsHeading": "Product Specifications",
+    "highlightsHeading": "Key Features",
+    "fabricHeading": "Fabric & Care",
+    "reviewsHeading": "REVIEWS",
+    "basedOnReviews": "Based on {count} reviews",
+    "ratingSnapshot": "RATING SNAPSHOT",
+    "averageRatings": "AVERAGE RATINGS",
+    "starMinLabel": "1 Star",
+    "starMaxLabel": "5 Star",
+    "searchReviewsPlaceholder": "Search reviews and topics",
+    "reviewListHeading": "Review List",
+    "showingReviews": "Showing 1-{shown} of {total} verified reviews",
+    "sortByLabel": "Sort by:",
+    "sortHighest": "Highest rated",
+    "sortLowest": "Lowest rated",
+    "sortNewest": "Newest",
+    "verifiedBuyer": "Verified buyer",
+    "loadMoreReviews": "Load More",
+    "reviewsPaginationText": "1-{shown} of {total} reviews",
+    "outOfFive": "out of 5",
+    "reviewsParen": "({count} Reviews)",
+    "helpfulLabel": "Helpful",
+    "promoCard": {
+      "title": "Gymfresh Member Perks",
+      "subtitle": "20% Off Orders Over {amount}",
+      "cta": "Explore Offer",
+      "perks": [
+        "Express dispatch within 24h",
+        "4-way stretch performance weave",
+        "Free 30-day size exchanges",
+        "Verified Gymfresh quality seal"
+      ]
+    },
+    "suggestedTitle": "YOU MIGHT ALSO LIKE",
+    "suggestedSubtitle": "Curated performance essentials to complete your training kit",
+    "addedToast": "Added {title} ({size}) to your bag"
+  },
+  "plp": {
+    "defaultBadge": "New Arrival",
+    "defaultFitPrefix": "Sculpt Fit · ",
+    "quickAddTitle": "Quick Add — Select Size",
+    "promoBanners": {
+      "drop": {
+        "title": "HEAVYWEIGHT STREET DROP",
+        "subtitle": "Washed cotton silhouettes built for every lift.",
+        "cta": "Shop Collection"
+      },
+      "studio": {
+        "title": "STUDIO SCULPT SERIES",
+        "subtitle": "Second-skin seamless support for pilates and mobility.",
+        "cta": "Discover Now"
+      }
+    }
+  },
+  "home": {
+    "newDropsTitle": "NEW DROP ESSENTIALS™",
+    "heroPromo": {
+      "eyebrow": "THE SCULPT & LIFT CAPSULE",
+      "headline": "ENGINEERED TO MOVE",
+      "cta": "Shop New Drop"
+    },
+    "featuredItemsTitle": "FEATURED ITEMS",
+    "seeMore": "SEE MORE",
+    "newArrivalsTitle": "NEW ARRIVALS",
+    "seeAll": "SEE ALL",
+    "splitWomenCta": "SHOP WOMEN",
+    "splitMenCta": "SHOP MEN",
+    "splitWomenAlt": "Women Activewear Collection",
+    "splitMenAlt": "Men Training & Dumbbells Gear",
+    "discoverMoreEyebrow": "DISCOVER MORE",
+    "shopByCategoryHeading": "SHOP BY CATEGORY",
+    "exclusiveHeading": "GYMFRESH EXCLUSIVE COLLECTION",
+    "exclusiveFrontAlt": "GymFresh Exclusive Hoodie - Front View",
+    "exclusiveBackAlt": "GymFresh Exclusive Hoodie - Back View",
+    "exclusiveModelAlt": "Model wearing GymFresh Exclusive Collection",
+    "promoDiscountHeadline": "NEW HERE? WANT AN EXTRA 10% OFF?",
+    "promoDiscountSubtitle": "Sign up to our emails to get an extra 10% off.",
+    "promoDiscountSignUp": "SIGN UP",
+    "promoDiscountSuccess": "✓ Check your inbox for your 10% off discount code!",
+    "promoDiscountClaim": "CLAIM 10%",
+    "promoDiscountClaiming": "CLAIMING...",
+    "trendingNowHeading": "TRENDING RIGHT NOW",
+    "womenTab": "Women",
+    "menTab": "Men",
+    "seasonEvent": "SEASON",
+    "eventLabel": "EVENT",
+    "saleLabel": "SALE",
+    "howDoYouTrainHeading": "HOW DO YOU TRAIN?",
+    "waitTheresMoreHeading": "WAIT THERE'S MORE...",
+    "exploreMoreCategories": "Explore More Categories",
+    "trustProcessQuote": "Trust isn't a moment, it's a process.",
+    "exploreCategoryLabels": {
+      "leggings": "LEGGINGS & BOTTOMS",
+      "bras": "SPORTS BRAS",
+      "hoodies": "HOODIES & LAYERS",
+      "sets": "TRAINING SETS",
+      "shorts": "SHORTS & SCULPT",
+      "tees": "TEES & TOPS",
+      "outerwear": "OUTERWEAR & MENS"
+    }
+  },
+  "about": {
+    "eyebrow": "ABOUT US",
+    "heroTitle": "Built for the Daily Grind",
+    "heroDescription": "Gymfresh designs technical training apparel for lifters, runners, and everyday athletes worldwide. Every silhouette is wear-tested under heavy sets so nothing gets between you and your next personal best.",
+    "heroImageAlt": "Gymfresh athletes and design team",
+    "teamHeading": "The People Behind the Kit",
+    "teamSubheading": "Pattern engineers, biomechanics specialists, and lifters building breathable, squat-proof essentials from our Sofia and London studios.",
+    "filterTeamLabel": "Filter by team",
+    "allTeams": "All teams",
+    "filterCountryLabel": "Filter by country",
+    "allCountries": "All countries",
+    "openRolesHeading": "Open Roles at Gymfresh",
+    "openRolesSubheading": "Design & Performance Engineering",
+    "openRoleTitle": "Senior Technical Apparel Patternmaker (Sofia / Hybrid)",
+    "openRoleDescription": "Lead ergonomic seam placement, compression grading, and wear-trial iterations across our SoftSense and Seamless collections. Work closely with fabric mills to validate stretch recovery, sweat-wicking finishes, and durability.",
+    "openRolesFootnote": "All full-time roles include a monthly training allowance, flexible studio hours, and private health coverage.",
+    "notifyHeading": "Get notified when new roles open",
+    "notifySuccess": "Thanks for subscribing — we'll notify you as soon as matching positions open.",
+    "valuesHeading": "What Drives Every Stitch",
+    "valuesSubheading": "Six principles that shape our fabrics, testing lab, and community spaces.",
+    "storyHeading": "Our Story",
+    "storyParagraphs": [
+      "Gymfresh started at home in 2021 with one simple goal: workout leggings and tops that stay put and keep their shape after every wash.",
+      "We shared the first small batch with family and close friends at the gym. People loved how they felt, and word spread fast.",
+      "In 2026, every new piece still goes through 100 hours of sweat, friction, and wash testing before it enters our store."
+    ],
+    "storySteps": [
+      {
+        "step": "01",
+        "year": "2021",
+        "icon": "1",
+        "title": "Started at Home",
+        "description": "We started from home and shared our first pieces with family and friends. Everyone loved them."
+      },
+      {
+        "step": "02",
+        "year": "2023",
+        "icon": "2",
+        "title": "Going Global",
+        "description": "We decided to make the brand known worldwide. Step by step, it happened."
+      },
+      {
+        "step": "03",
+        "year": "2025",
+        "icon": "3",
+        "title": "A Global Hit",
+        "description": "Athletes everywhere loved the fit, turning Gymfresh into a global hit."
+      },
+      {
+        "step": "04",
+        "year": "2026",
+        "icon": "4",
+        "title": "Shipping Worldwide",
+        "description": "Our journey through the skies began, delivering every order to customers all around the world."
+      }
+    ],
+    "emblemAriaLabel": "Square-dot logo — dots react on hover, scatter on press-and-hold or double-click, and flow back into place on click"
+  },
+  "cart": {
+    "title": "Your Bag",
+    "wishlistTitle": "Wishlist",
+    "emptyTitle": "YOUR BAG IS EMPTY",
+    "emptySubtitle": "There are no products in your bag",
+    "shopMens": "Shop Mens",
+    "shopWomens": "Shop Womens",
+    "continueShopping": "Continue Shopping",
+    "subtotal": "Subtotal",
+    "discount": "Discount",
+    "shipping": "Estimated Shipping",
+    "freeShipping": "Free",
+    "total": "Total",
+    "promoPlaceholder": "Enter promo code",
+    "applyPromo": "Apply",
+    "removePromo": "Remove",
+    "proceedToCheckout": "Checkout",
+    "freeShippingQualified": "You've unlocked Free Standard Shipping!",
+    "freeShippingAway": "You're {amount} away from Free Standard Shipping"
+  },
+  "checkout": {
+    "title": "Checkout",
+    "contactHeading": "Contact",
+    "deliveryHeading": "Delivery Method",
+    "addressDelivery": "Home or Office Address",
+    "courierOffice": "Work or Alternate Address",
+    "shippingMethodHeading": "Shipping Method",
+    "standardShipping": "Standard Delivery (1–2 business days)",
+    "officeShipping": "Pickup Point Delivery",
+    "expressShipping": "Express Next-Day Delivery",
+    "paymentHeading": "Payment Method",
+    "payCard": "Credit/Debit Card",
+    "payCod": "Cash on Delivery",
+    "placeOrder": "Complete Order",
+    "processing": "Processing...",
+    "orderSummary": "Order Summary",
+    "successTitle": "Order Confirmed",
+    "successSubtitle": "Thank you for training with Gymfresh. Your confirmation summary is below."
+  },
+  "account": {
+    "title": "My Account",
+    "hello": "Hello",
+    "profileTab": "Profile & Security",
+    "ordersTab": "Your Orders",
+    "paymentTab": "Payment Details",
+    "addressesTab": "Saved Addresses",
+    "helpTab": "Help",
+    "wishlistTab": "Wishlist",
+    "settingsTab": "Settings",
+    "noOrders": "You have not placed any orders yet.",
+    "orderNumber": "Order",
+    "status": "Status",
+    "viewDetails": "View Order Details"
+  },
+  "faq": {
+    "title": "Frequently asked Questions",
+    "subtitle": "Everything you need to know about sizing, delivery, promo codes, and 30-day returns.",
+    "allCategories": "All Questions",
+    "heroEyebrow": "Need Help?",
+    "generalGroupHeading": "GENERAL QUESTIONS",
+    "supportGroupHeading": "SIZING, CARE & BILLING",
+    "categoryHeading": "Category FAQ",
+    "quickCards": [
+      {
+        "id": "card-ship",
+        "icon": "truck",
+        "faqId": "faq-ship-1",
+        "title": "Free & Express Shipping",
+        "description": "Orders over €75 ship free automatically. Choose standard or next-day express at checkout."
+      },
+      {
+        "id": "card-track",
+        "icon": "box",
+        "faqId": "faq-ship-2",
+        "title": "Same-Day Dispatch",
+        "description": "Orders placed before 3:00 PM ship the same business day with full parcel tracking."
+      },
+      {
+        "id": "card-returns",
+        "icon": "shield",
+        "faqId": "faq-ret-1",
+        "title": "30-Day Returns",
+        "description": "Return or exchange unworn gear with tags attached within 30 calendar days."
+      },
+      {
+        "id": "card-sizing",
+        "icon": "shirt",
+        "faqId": "faq-size-1",
+        "title": "Seamless Sizing & Fit",
+        "description": "True-to-size 4-way stretch engineered for compression and unrestricted movement."
+      },
+      {
+        "id": "card-care",
+        "icon": "sparkles",
+        "faqId": "faq-size-2",
+        "title": "Care & Washing",
+        "description": "Wash cold at 30°C inside out and air-dry to preserve elastane recovery."
+      },
+      {
+        "id": "card-pay",
+        "icon": "card",
+        "faqId": "faq-pay-2",
+        "title": "Payments & Promo Codes",
+        "description": "Use codes like GYMFRESH10 or WELCOME20 directly inside your bag or checkout."
+      }
+    ],
+    "moreQuestionsTitle": "Have Additional Questions?",
+    "moreQuestionsPlaceholder": "Your email address",
+    "moreQuestionsSend": "Send",
+    "moreQuestionsSent": "Thanks! We received your email and will write back within 1 business day.",
+    "moreQuestionsError": "Please enter a valid email address.",
+    "moreQuestionsAsideTitle": "GymFresh Support Desk",
+    "moreQuestionsAsideText": "Send us a quick note or explore direct channels on our Contact page for faster assistance.",
+    "heroHighlightItems": [
+      {
+        "icon": "truck",
+        "label": "Free shipping over €75"
+      },
+      {
+        "icon": "shield",
+        "label": "30-day returns & exchanges"
+      },
+      {
+        "icon": "mail",
+        "label": "Fast reply within 24h"
+      }
+    ],
+    "moreQuestionsEyebrow": "DIRECT SUPPORT · 01"
+  },
+  "contact": {
+    "title": "Get in Touch",
+    "subtitle": "If you have any questions or need help, please fill out the form below. We do our best to respond within 1 business day.",
+    "sendMessage": "Submit",
+    "sending": "Sending...",
+    "sentSuccess": "Message received — our support team will reply within 24 hours.",
+    "heroTitle": "Get in touch with us",
+    "sectionHeading": "Contact us",
+    "openComposerAria": "Open message form",
+    "closeComposerAria": "Close message form",
+    "ordersTitle": "Orders & shipping",
+    "ordersLink": "Ask about an existing order",
+    "supportTitle": "Customer support",
+    "supportLinkPrefix": "Email",
+    "partnerTitle": "Partner requests",
+    "partnerLink": "Submit a partnership inquiry",
+    "exchangesTitle": "Sizing & exchanges",
+    "exchangesLink": "Browse 30-day exchange guide",
+    "generalTitle": "General inquiries",
+    "generalLinkPrefix": "Call",
+    "brandTitle": "About & brand",
+    "brandLink": "Explore the GymFresh story",
+    "formHeading": "Write to us",
+    "nameLabel": "Name",
+    "emailLabel": "Your email address",
+    "purposeSelect": "Select a Purpose",
+    "purposeFloating": "Purpose",
+    "subjectLabel": "Subject",
+    "messageLabel": "Message",
+    "purposes": [
+      "Order Tracking & Delivery Status",
+      "Size Advice & Product Fit",
+      "Returns & 30-Day Exchanges",
+      "Promo Codes & Billing",
+      "Studio & Partnership Inquiries"
+    ],
+    "errors": {
+      "name": "Name is required.",
+      "email": "Valid email address is required.",
+      "purpose": "Please select a purpose.",
+      "subject": "Subject is required.",
+      "message": "Please provide at least 10 characters in your message."
+    },
+    "receivedBadge": "Message Received",
+    "receivedTitle": "Thank you for getting in touch",
+    "sendAnother": "Send Another Inquiry"
+  },
+  "legal": {
+    "termsTitle": "Terms & Conditions",
+    "privacyTitle": "Privacy Policy (GDPR)",
+    "shippingTitle": "Shipping & Delivery Policy",
+    "returnsTitle": "Returns & Size Exchanges"
+  },
+  "system": {
+    "notFound": {
+      "code": "404",
+      "title": "Page Not Found",
+      "description": "The page or product drop you are looking for is unavailable or has moved.",
+      "cta": "Explore Catalog",
+      "heading": "OOPS! PAGE NOT FOUND",
+      "backHome": "BACK TO HOME",
+      "goShopping": "GO SHOPPING"
+    },
+    "error": {
+      "title": "Something Went Wrong",
+      "description": "We hit an unexpected issue while loading this section. Please try again.",
+      "retry": "Try Again",
+      "home": "Back to Home",
+      "reload": "Reload",
+      "contactPrefix": "Please try again later or contact",
+      "codes": {
+        "400": {
+          "lines": [
+            "Hold on...",
+            "That request",
+            "wasn't valid."
+          ],
+          "description": "The page received malformed or incomplete parameters."
+        },
+        "401": {
+          "lines": [
+            "Access check...",
+            "You need to",
+            "sign in first."
+          ],
+          "description": "Authentication is required before viewing this resource."
+        },
+        "403": {
+          "lines": [
+            "Restricted...",
+            "You don't have",
+            "access here."
+          ],
+          "description": "Permission is required to open this area of the store."
+        },
+        "429": {
+          "lines": [
+            "Slow down...",
+            "Too many requests",
+            "right now."
+          ],
+          "description": "Please wait a moment before refreshing or retrying."
+        },
+        "500": {
+          "lines": [
+            "Sorry...",
+            "It's not you.",
+            "It's us."
+          ],
+          "description": "We're experiencing an internal server problem."
+        },
+        "502": {
+          "lines": [
+            "Hang tight...",
+            "Bad response",
+            "upstream."
+          ],
+          "description": "One of our upstream services returned an invalid response."
+        },
+        "503": {
+          "lines": [
+            "Be right back...",
+            "Service is",
+            "temporarily down."
+          ],
+          "description": "We're performing maintenance or handling high traffic."
+        },
+        "504": {
+          "lines": [
+            "Timed out...",
+            "Our server took",
+            "too long."
+          ],
+          "description": "The server did not receive a timely upstream response."
+        }
+      }
+    },
+    "skipToContent": "Skip to main content"
+  },
+  "a11y": {
+    "menuTitle": "Accessibility Menu",
+    "resetSettings": "Reset Settings",
+    "hideAccessibility": "Hide Accessibility",
+    "fontSettings": "Font Settings",
+    "fontSizeLabel": "Increase or decrease font size",
+    "letterSpacingLabel": "Letter spacing",
+    "lineHeightLabel": "Line height",
+    "adjustContent": "Adjust Content",
+    "readLine": "Read line",
+    "readingMask": "Reading mask",
+    "underlineLinks": "Underline links",
+    "highlightHeadings": "Highlight headings",
+    "highlightFocus": "Highlight focus",
+    "dyslexiaFont": "Dyslexia-friendly text",
+    "blockAnimations": "Block animations",
+    "adjustColors": "Adjust Colors",
+    "grayscaleDisplay": "Grayscale display",
+    "highContrast": "High contrast",
+    "invertColors": "Invert colors",
+    "adjustCursor": "Adjust Cursor",
+    "largeCursor": "Large cursor",
+    "closeMenuAria": "Close accessibility menu"
+  },
+  "seo": {
+    "siteDescription": "Shop engineered athletic apparel, squat-proof leggings, compression shirts, and gym accessories with express delivery.",
+    "homeTitle": "Athletic Apparel & Gym Wear",
+    "homeDescription": "Discover GYMFRESH performance activewear, seamless gym leggings, sculpting bodysuits, and heavyweight lifting essentials.",
+    "shopTitle": "Shop All Apparel & Vengeance Collection",
+    "shopDescription": "Explore the complete GYMFRESH athletic catalog: leggings, sports bras, bodysuits, lifting tops, shorts, and outerwear.",
+    "aboutTitle": "About Us — Engineered for Athletes",
+    "aboutDescription": "Learn how GYMFRESH designs wear-tested training apparel and meet the team behind our Sofia and London studios.",
+    "faqTitle": "Frequently Asked Questions",
+    "faqDescription": "Answers on shipping times, free 30-day returns, size guides, promo codes, and payment options.",
+    "contactTitle": "Contact Customer Support",
+    "contactDescription": "Reach out to GYMFRESH support for order help, sizing advice, returns, or wholesale inquiries.",
+    "authTitle": "Sign In or Create Account",
+    "authDescription": "Access your GYMFRESH profile, saved addresses, wishlist, and real-time order tracking.",
+    "loginTitle": "Sign In",
+    "registerTitle": "Create Account",
+    "forgotTitle": "Reset Password",
+    "forgotDescription": "Reset the password linked to your GYMFRESH athlete account.",
+    "accountTitle": "My Account",
+    "accountDescription": "Manage your GYMFRESH profile, saved cards, delivery addresses, wishlist, and order history.",
+    "checkoutTitle": "Checkout",
+    "checkoutDescription": "Complete your GYMFRESH order securely with card or cash on delivery.",
+    "checkoutSuccessTitle": "Order Confirmed",
+    "checkoutSuccessDescription": "Your GYMFRESH order is confirmed. Review your order reference and dispatch details."
+  },
+  "search": {
+    "ariaLabel": "Search Catalog",
+    "resultsFor": "RESULTS FOR \"{term}\"",
+    "keepShoppingFor": "KEEP SHOPPING FOR \"{term}\"",
+    "recommendedForYou": "RECOMMENDED FOR YOU",
+    "trendingSearches": "Trending Searches",
+    "clearSearch": "Clear search",
+    "viewAllResults": "View All Results",
+    "noResults": "No matching gear found for \"{term}\". Try another keyword."
+  },
+  "wishlistModal": {
+    "title": "SAVE TO WISHLIST",
+    "description": "Save all your favorite fits and accessories in one place so you can come back to them anytime.",
+    "createAccount": "Create Account",
+    "logIn": "Log In"
+  },
+  "stockAlerts": {
+    "title": "Stock alerts",
+    "selectSize": "Please select a size",
+    "invalidEmail": "Please enter a valid email address.",
+    "noSizeError": "Please select a size.",
+    "emailLabel": "Email address",
+    "submit": "Sign up",
+    "submitting": "Signing up..."
+  },
+  "auth": {
+    "welcomeBack": "Welcome back",
+    "createAccountTitle": "Create your account",
+    "signInSubtitle": "Sign in to track orders, saved addresses, and wishlist items.",
+    "registerSubtitle": "Join GymFresh for early access to drops and 30-day free exchanges.",
+    "fullName": "Full name",
+    "email": "Email address",
+    "phone": "Phone number",
+    "password": "Password",
+    "rememberMe": "Keep me signed in",
+    "forgotPassword": "Forgot password?",
+    "acceptTerms": "I accept the Terms & Privacy Policy",
+    "marketingConsent": "Send me product drop alerts and exclusive member offers",
+    "signInBtn": "Sign In",
+    "createAccountBtn": "Create Account",
+    "signingIn": "Signing in...",
+    "creatingAccount": "Creating account...",
+    "switchToRegister": "New here? Create an account",
+    "switchToLogin": "Already have an account? Sign in",
+    "orContinueWith": "Or continue with",
+    "forgotHeading": "RESET PASSWORD",
+    "forgotDescription": "Enter the email linked to your GymFresh profile and we will send password reset instructions.",
+    "resetLinkSent": "Reset Link Sent",
+    "resetSentBody": "If an account exists for {email}, we have sent a password reset link.",
+    "tryAnotherEmail": "Try a different email",
+    "sendResetLink": "SEND RESET LINK",
+    "sending": "SENDING...",
+    "backToSignIn": "Back to Sign In",
+    "invalidEmailError": "Please enter a valid email address.",
+    "continueWithFacebook": "Continue with Facebook",
+    "continueWithGoogle": "Continue with Google",
+    "continueWithApple": "Continue with Apple",
+    "errRequired": "Please fill in all required fields.",
+    "errFullName": "Please enter your full name.",
+    "errAcceptTerms": "Please accept the terms and conditions to register."
+  },
+  "placeholders": {
+    "email": "Email",
+    "firstName": "First name",
+    "lastName": "Last name",
+    "address1": "Address Line 1",
+    "address2": "Address Line 2 (Optional)",
+    "city": "City",
+    "postalCode": "Postal code",
+    "phone": "Phone",
+    "cardNumber": "Card number",
+    "cardExpiry": "Expiration date (MM / YY)",
+    "cardCvc": "Security code",
+    "cardName": "Name on card",
+    "promoCode": "Enter code",
+    "faqSearch": "Search shipping, pricing, sizing, returns...",
+    "modalName": "e.g. Alex Morgan",
+    "modalPhone": "e.g. +1 555 234 5678",
+    "modalEmail": "name@example.com",
+    "modalCity": "e.g. New York",
+    "modalAddress": "Street, apartment, or suite number"
+  },
+  "faqExtra": {
+    "searchPlaceholder": "Search shipping, pricing, sizing, returns...",
+    "noResults": "No questions matched your search.",
+    "stillNeedHelp": "Still need help?",
+    "contactSupport": "Contact Support"
+  },
+  "aboutExtra": {
+    "womenTab": "Women",
+    "menTab": "Men",
+    "freeExpressNote": "Free express shipping over {amount} and 30-day returns on all orders.",
+    "showMore": "Show more",
+    "showLess": "Show less",
+    "detailsBtn": "Details",
+    "subscribeBtn": "Subscribe",
+    "subscribingBtn": "Subscribing...",
+    "emailPlaceholderLabel": "Email address",
+    "shopTrainHeading": "SHOP BY HOW YOU TRAIN",
+    "shopMoreHeading": "READY TO UPGRADE YOUR KIT?",
+    "trainCards": {
+      "women": [
+        {
+          "title": "SHOP LIFTING FITS",
+          "ctaText": "Engineered support built for your heaviest sets — Shop Women’s Lifting."
+        },
+        {
+          "title": "SHOP STUDIO & PILATES",
+          "ctaText": "Ultra-soft sculpted fabrics made to move with you — Explore the Drop."
+        },
+        {
+          "title": "SHOP RUNNING GEAR",
+          "ctaText": "Lightweight, sweat-wicking essentials for every mile — Shop Now."
+        },
+        {
+          "title": "SHOP REST DAY LOUNGE",
+          "ctaText": "Relaxed silhouettes for recovery and everyday wear — View Collection."
+        }
+      ],
+      "men": [
+        {
+          "title": "SHOP STRENGTH TRAINING",
+          "ctaText": "Durable, breathable cuts built for peak performance — Shop Men’s."
+        },
+        {
+          "title": "SHOP CONDITIONING",
+          "ctaText": "Zero-distraction shorts and tops ready for high output — Shop Now."
+        },
+        {
+          "title": "SHOP TRACK & RUN",
+          "ctaText": "Featherweight layers built for speed in any weather — Explore Gear."
+        },
+        {
+          "title": "SHOP EVERYDAY FLEECE",
+          "ctaText": "Heavyweight hoodies and joggers made to go anywhere — Discover More."
+        }
+      ]
+    },
+    "moreTabs": {
+      "essentials": "Essentials",
+      "trending": "Trending",
+      "performance": "Performance",
+      "accessories": "Accessories"
+    },
+    "moreCards": {
+      "essentials": [
+        {
+          "title": "Shop Best-Selling Sets",
+          "description": "Our highest-rated fits in fresh seasonal colorways. Pick your kit today."
+        },
+        {
+          "title": "Upgrade Your Tops & Tees",
+          "description": "Breathable organic blends and seamless tanks built for daily rotation."
+        },
+        {
+          "title": "Find Your Perfect Shorts",
+          "description": "From high-waisted staples to zippered training shorts — shop your size now."
+        },
+        {
+          "title": "Complete Your Kit Today",
+          "description": "Free express shipping over {amount} and 30-day returns on all orders."
+        }
+      ],
+      "trending": [
+        {
+          "title": "New Arrivals Just Landed",
+          "description": "Be first to wear the newest performance capsules before they sell out."
+        },
+        {
+          "title": "Community Favorites",
+          "description": "Backed by athletes around the world. Discover what everyone is wearing."
+        },
+        {
+          "title": "Limited Edition Colorways",
+          "description": "Small-batch drops crafted to stand out on and off the gym floor."
+        },
+        {
+          "title": "Shop Full Outfits",
+          "description": "Mix and match tops, leggings, and outer layers built to pair effortlessly."
+        }
+      ],
+      "performance": [
+        {
+          "title": "Compression Engineered",
+          "description": "Targeted support and four-way stretch designed to move without restriction."
+        },
+        {
+          "title": "Seamless Freedom",
+          "description": "Minimal seams and breathable knit panels keep you cool through every rep."
+        },
+        {
+          "title": "All-Weather Outerwear",
+          "description": "Wind-resistant warm-up jackets and half-zips ready for early mornings."
+        },
+        {
+          "title": "High-Impact Support",
+          "description": "Locked-in comfort built for sprints, box jumps, and conditioning circuits."
+        }
+      ],
+      "accessories": [
+        {
+          "title": "Shop Training Bags",
+          "description": "Compartmentalized duffels and totes built for gym-to-street transitions."
+        },
+        {
+          "title": "Crew Socks & Essentials",
+          "description": "Cushioned arch support and ribbed cuffs made to anchor every outfit."
+        },
+        {
+          "title": "Caps & Headwear",
+          "description": "Lightweight breathable caps designed to shield your focus outdoors."
+        },
+        {
+          "title": "Hydration & Equipment",
+          "description": "Every small detail that keeps your training routine locked in — shop now."
+        }
+      ]
+    }
+  },
+  "plpExtra": {
+    "filters": "Filters",
+    "clearAll": "Clear all",
+    "showingCount": "{shown} of {total} products",
+    "noMatch": "No products match the selected filters.",
+    "resetFilters": "Reset Filters",
+    "loadMore": "Load More",
+    "accordions": {
+      "sort": "Sort By",
+      "productType": "Product Type",
+      "size": "Size",
+      "features": "Features",
+      "fit": "Fit",
+      "activity": "Activity",
+      "collection": "Collection",
+      "color": "Color",
+      "price": "Price"
+    },
+    "sortOptions": {
+      "relevancy": "Relevancy",
+      "priceLow": "Price: Low to High",
+      "priceHigh": "Price: High to Low",
+      "newest": "Newest"
+    }
+  },
+  "footerExtra": {
+    "hoursValue": "Mon–Fri · 09:00–18:00"
+  },
+  "orderDetail": {
+    "backToOrders": "Back to Your Orders",
+    "title": "Order Details",
+    "orderDate": "Order date",
+    "orderNo": "Order No.",
+    "shipTo": "Ship to",
+    "invoiceTo": "Invoice to",
+    "deliveryTitle": "Delivery",
+    "dispatchedBy": "Dispatched by",
+    "statusDelivered": "delivered with",
+    "statusShipped": "shipped with",
+    "statusInProgress": "in progress with",
+    "sizeLabel": "Size",
+    "colorLabel": "Color",
+    "qtyLabel": "Qty",
+    "soldBy": "Sold by",
+    "paidWith": "Paid with",
+    "paymentCardLabel": "Credit / Debit Card",
+    "paymentCodLabel": "Cash on Delivery",
+    "shippingHandling": "Shipping & handling",
+    "promoDiscount": "Promo discount",
+    "orderSubtotal": "Order subtotal",
+    "totalLabel": "Total",
+    "inclVat": "incl. VAT",
+    "documentsTitle": "Documents",
+    "downloadInvoice": "Download Invoice",
+    "questionsOrders": "Questions about your orders",
+    "questionsReturns": "Questions about order returns",
+    "anchors": {
+      "details": "Details",
+      "addresses": "Addresses",
+      "delivery": "Delivery",
+      "payment": "Payment method",
+      "returns": "Returns"
+    },
+    "deliverySteps": {
+      "step1": "Order Confirmed",
+      "step2": "Shipped",
+      "step3": "Delivered"
+    }
+  },
+  "accountExtra": {
+    "recentOrderFallback": "Recent Order",
+    "helloPrefix": "Hello,",
+    "athleteFallback": "Athlete",
+    "backToAccount": "Account",
+    "mobileSubtitles": {
+      "orders": "Check orders, status and invoices",
+      "payment": "Manage saved debit & credit cards",
+      "addresses": "Manage your saved delivery addresses",
+      "help": "Browse answers & contact Gymfresh team",
+      "profile": "Your name, email and date of birth",
+      "wishlist": "View saved athletic items and quick-add fits",
+      "settings": "Email alerts & privacy preferences"
+    },
+    "ordersSection": {
+      "emptyText": "No orders placed yet. Ready for your next kit?",
+      "itemsCountLabel": "{count} items",
+      "statusDelivered": "Delivered",
+      "statusShipped": "Shipped",
+      "statusPaid": "Paid",
+      "statusProcessing": "Processing",
+      "showLess": "Show less orders",
+      "showMore": "Show more ({count} more)"
+    },
+    "paymentSection": {
+      "subtitle": "Manage and remove your saved payment cards below.",
+      "emptyText": "No debit or credit cards saved to your account yet.",
+      "defaultBadge": "Default",
+      "expiresPrefix": "Expires",
+      "setDefault": "Set default",
+      "removeBtn": "Remove",
+      "removeAriaLabel": "Remove card ending in {last4}",
+      "addCardBtn": "Add New Debit / Credit Card",
+      "cancel": "Cancel",
+      "securedNote": "All transactions are secure and encrypted.",
+      "saveCardBtn": "Save Card",
+      "savingCardBtn": "Saving Card...",
+      "errCardNumber": "Enter a valid card number (minimum 12 digits).",
+      "errExpiry": "Expiration date (MM / YY) is required.",
+      "errCvc": "Security code is required.",
+      "errHolder": "Name on card is required.",
+      "deleteTitle": "Remove Payment Card",
+      "deletePrompt": "Are you sure you want to remove the",
+      "deletePromptTail": "ending in",
+      "deletePromptEnd": "? You can re-add it at any time during checkout.",
+      "keepCard": "Keep Card",
+      "yesRemoveCard": "Yes, Remove Card",
+      "toastCardSaved": "Card Saved",
+      "toastDefaultUpdated": "Default Card Updated",
+      "toastCardRemoved": "Card Removed",
+      "toastCardRemovedDesc": "Payment card deleted from your account."
+    },
+    "addressesSection": {
+      "addBtn": "Add New Address",
+      "cancelBtn": "Cancel Form",
+      "fieldLabel": "Label (optional)",
+      "fieldLabelPlaceholder": "e.g. Home, Gym Locker, Office",
+      "fieldFirstName": "First Name",
+      "fieldLastName": "Last Name",
+      "fieldPhone": "Phone Number",
+      "fieldCity": "City",
+      "fieldPostalCode": "Postal Code",
+      "fieldStreet": "Street Address",
+      "fieldStreetPlaceholder": "Vitosha Blvd 89, Apt 4",
+      "fieldCourier": "Delivery Note",
+      "fieldOffice": "Building / Instructions",
+      "fieldOfficePlaceholder": "e.g. Entrance B, Floor 3",
+      "typeAddress": "Address",
+      "typeCourierOffice": "Work / Alternate Address",
+      "saveAddressBtn": "Save Address",
+      "savingAddressBtn": "Saving Address...",
+      "emptyText": "No addresses saved yet. Add a delivery address above.",
+      "defaultBadge": "Default",
+      "removeBtn": "Remove",
+      "errMissingRequired": "Please fill in name, phone, and city.",
+      "errStreet": "Please enter a street address.",
+      "errOffice": "Please provide an address or delivery note.",
+      "toastSaved": "Address Saved"
+    },
+    "helpSection": {
+      "needQuickHelp": "Need Quick Help?",
+      "visitFaq": "Visit FAQ",
+      "contactForm": "Contact Form",
+      "emailLabel": "Email",
+      "studioHoursLabel": "Studio Hours",
+      "studioHoursValue": "Mon–Fri: 09:00–18:00 EET",
+      "phoneLabel": "Phone",
+      "chatSubtitle": "Available Mon-Fri 09:00-18:00 EET"
+    },
+    "profileSection": {
+      "firstNameLabel": "First Name",
+      "lastNameLabel": "Last Name",
+      "emailLabel": "Email Address",
+      "birthDateLabel": "Date of Birth (Select from calendar)",
+      "phoneLabel": "Phone Number (Optional)",
+      "saveBtn": "Save Profile Details",
+      "savingBtn": "Saving Profile Details...",
+      "toastUpdated": "Profile Updated"
+    },
+    "wishlistSection": {
+      "subtitle": "{count} saved activewear items.",
+      "emptyText": "Your wishlist is currently empty. Save pieces while browsing!",
+      "exploreCatalog": "Explore Catalog"
+    },
+    "settingsSection": {
+      "subtitle": "Manage what you hear from Gymfresh. Your preferences are saved automatically.",
+      "yesReceiveEmails": "Yes, I want to receive email notifications",
+      "toastSaved": "Preferences Saved",
+      "toggles": [
+        {
+          "key": "newsletter",
+          "title": "Newsletter",
+          "description": "Our daily editorial, offers, limited collections and new product launches."
+        },
+        {
+          "key": "sizesBackInStock",
+          "title": "Sizes Back in Stock",
+          "description": "We let you know as soon as the items and sizes you checked are back in stock."
+        },
+        {
+          "key": "wishlistAndBag",
+          "title": "Wishlist and Shopping Bag",
+          "description": "We remind you when the items you saved in your Wishlist or Shopping Bag have low stock or go on sale."
+        },
+        {
+          "key": "recommendations",
+          "title": "Personalized Recommendations",
+          "description": "We curate gear recommendations based on your training style and viewed collections."
+        },
+        {
+          "key": "feedback",
+          "title": "Customer Feedback",
+          "description": "We ask for your thoughts on your purchases, deliveries and our online store."
+        },
+        {
+          "key": "newCollections",
+          "title": "New Releases & Athlete Drops",
+          "description": "Get first access alerts when capsule training collections arrive."
+        }
+      ],
+      "consentPrefix": "By agreeing, you consent to receive e-mail notifications at",
+      "consentMiddle": "with newsletters, exclusive deals, personalized tips and feedback prompts. For more information read our",
+      "privacyLinkText": "Privacy Statement",
+      "consentEnd": ". If you want to stop receiving them, adjust your switches above at any time."
+    },
+    "invoicePrefix": "GYMFRESH INVOICE — Order #",
+    "invoiceDate": "Date:",
+    "invoiceCustomer": "Customer:",
+    "invoiceAddress": "Address:",
+    "invoiceItems": "Items:",
+    "invoiceSubtotal": "Subtotal:",
+    "invoiceDiscount": "Discount",
+    "invoiceShipping": "Shipping:",
+    "invoiceTotal": "Total:"
+  },
+  "checkoutExtra": {
+    "expressCheckout": "Express checkout",
+    "orDivider": "OR",
+    "contactUpper": "CONTACT",
+    "countryRegionLabel": "Country/Region",
+    "shippingMethodUpper": "SHIPPING METHOD",
+    "shippingAddressPrompt": "Enter your shipping address to view available shipping methods.",
+    "standardLabel": "Standard Shipping",
+    "standardSubtitle": "1–2 business days",
+    "expressLabel": "Express Priority Shipping",
+    "expressSubtitle": "Guaranteed next business day dispatch",
+    "paymentUpper": "PAYMENT",
+    "encryptedNote": "All transactions are secure and encrypted.",
+    "useSameBilling": "Use shipping address as billing address",
+    "paypalRedirectNote": "You will be guided to confirm your payment of",
+    "paypalRedirectTail": "with PayPal.",
+    "codNotePrefix": "Settle",
+    "codNoteSuffix": "directly upon parcel delivery.",
+    "saveInfoTitle": "Save my information for a faster checkout",
+    "mobileOptional": "Mobile phone (optional)",
+    "payNow": "Pay Now",
+    "summaryWithCount": "Order Summary ({count} items)",
+    "sizeShort": "Size",
+    "qtyShort": "Qty",
+    "errEmail": "Valid email address is required.",
+    "errFirstName": "First name is required.",
+    "errLastName": "Last name is required.",
+    "errAddressLine": "Address Line 1 is required.",
+    "errCity": "City is required.",
+    "errPhone": "Valid phone number is required.",
+    "errCardNumber": "Enter a valid card number (minimum 12 digits).",
+    "errCardExpiry": "Expiration date (MM / YY) is required.",
+    "errCardCvc": "Security code is required.",
+    "errCardName": "Name on card is required.",
+    "success": {
+      "unavailableTitle": "Order Summary Unavailable",
+      "unavailableDesc": "We could not locate an active confirmation record in this session.",
+      "viewOrders": "View Orders",
+      "continueShopping": "Continue Shopping",
+      "thankYouEyebrow": "THANK YOU",
+      "confirmedTitle": "YOUR ORDER IS CONFIRMED",
+      "emailConfirmationNote": "We will be sending you an email confirmation to {email} shortly",
+      "placedOnLine": "Order #{number} was placed on",
+      "placedOnSuffix": "and is currently in progress",
+      "expectedDelivery": "Expected Delivery Date:",
+      "trackYourOrder": "Track Your Order",
+      "orderDetailEyebrow": "ORDER DETAIL",
+      "paidInCurrency": "Paid in {currency}",
+      "codInCurrency": "Cash on Delivery ({currency})",
+      "downloadInvoice": "Download Invoice",
+      "shippingAddressUpper": "SHIPPING ADDRESS",
+      "billingAddressUpper": "BILLING ADDRESS",
+      "contactDetailsUpper": "CONTACT DETAILS",
+      "orderSummaryUpper": "ORDER SUMMARY ({count})",
+      "eachPrice": "each",
+      "showLess": "Show less",
+      "showMore": "Show more ({count} more)",
+      "steps": [
+        "ORDER CONFIRMED",
+        "START PRODUCTION",
+        "QUALITY CHECK",
+        "DISPATCHED ITEM",
+        "PRODUCT DELIVERED"
+      ]
+    },
+    "modal": {
+      "title": "SECURE CHECKOUT • GYMFRESH",
+      "orderConfirmedEyebrow": "Order Confirmed",
+      "thankYouTitle": "Thank You For Your Order!",
+      "orderRefPrefix": "Order Reference:",
+      "selectedGateway": "Selected Payment Method:",
+      "totalAmount": "Total Amount:",
+      "integrationTitle": "Merchant / Client Integration Note:",
+      "continueShopping": "Continue Shopping",
+      "step1Title": "1. Delivery Details",
+      "allFieldsRequired": "All fields required",
+      "fullNameLabel": "Full Name *",
+      "phoneLabel": "Phone Number *",
+      "emailLabel": "Email Address *",
+      "cityLabel": "City / Town *",
+      "deliveryAddressLabel": "Delivery Address *",
+      "step2Title": "2. Payment Method",
+      "selectProvider": "Select provider",
+      "itemsCount": "Items ({count})",
+      "confirmAndPay": "CONFIRM & PAY •",
+      "securityBadge": "256-Bit SSL Encrypted • 30-Day Money Back Guarantee",
+      "errFullName": "Please enter your full name",
+      "errDeliveryAddress": "Delivery address is required"
+    }
+  },
+  "cartExtra": {
+    "offSave": "{pct}% OFF | SAVE {amount}",
+    "eachPrice": "{amount} each",
+    "itemRemoved": "Item removed",
+    "undoBtn": "Undo ({seconds}s)",
+    "sizeLabel": "Size",
+    "discountCodeLabel": "DISCOUNT CODE",
+    "loadingCheckout": "Loading checkout...",
+    "proceedToCheckoutBtn": "Proceed to check out",
+    "saveToWishlistDescription": "Ever wish you could save all your fave fits & accessories in one place to come back to later? Keep them together in your wishlist.",
+    "moveToBag": "Move to Bag",
+    "syncWishlistPrompt": "Save your items across devices by signing into your Gymfresh account.",
+    "appliedSuffix": "applied",
+    "removePromoLabel": "Remove",
+    "wishlistEmpty": "Your wishlist is empty",
+    "discoverStyles": "Discover Styles",
+    "removeItemAria": "Remove item",
+    "standardThresholdTooltip": "Standard free shipping threshold is {amount}",
+    "couponSavings": "Coupon savings"
+  },
+  "modalExtra": {
+    "outOfStock": "Out of stock",
+    "adding": "Adding...",
+    "addedToCart": "ADDED TO CART",
+    "addToBagShort": "Add to bag",
+    "madeForStudio": "made for the studio",
+    "verifiedReviewsCount": "({count} verified reviews)",
+    "colorLabel": "Color:",
+    "sizeGuide": "Size Guide",
+    "warrantyLabel": "Official Warranty",
+    "thirtyDayReturnsShort": "30-Day Returns"
+  },
+  "authModal": {
+    "noAccountPrefix": "Don't have an account?",
+    "noAccountCta": "Create your account",
+    "noAccountSuffix": ", it takes less than a minute.",
+    "hasAccountPrefix": "Already have an account?",
+    "hasAccountCta": "Log in here",
+    "nameLabel": "Name",
+    "emailLabel": "Email ID",
+    "phoneLabel": "Phone No",
+    "passwordLabel": "Password",
+    "acceptTerms": "I Accept terms and conditions & privacy policy",
+    "marketingConsent": "Keep me updated on exclusive drops, sales & athlete news",
+    "rememberMe": "Remember me",
+    "forgotPassword": "Forgot password?",
+    "loginBtn": "LOGIN",
+    "loggingInBtn": "LOGGING IN...",
+    "registerBtn": "REGISTER",
+    "registeringBtn": "REGISTERING...",
+    "socialLoginLabel": "Login with social media",
+    "errRequired": "Please fill in all required fields.",
+    "errFullName": "Please enter your full name.",
+    "errAcceptTerms": "Please accept the terms and conditions to register.",
+    "continueWithFacebook": "Continue with Facebook",
+    "continueWithGoogle": "Continue with Google",
+    "continueWithApple": "Continue with Apple"
+  },
+  "shopExtra": {
+    "sortBtn": "Sort",
+    "filterBtn": "Filter",
+    "itemsMobile": "{count} items",
+    "shopAllHeading": "SHOP ALL",
+    "itemsAvailable": "{count} items available",
+    "noMatchFilters": "No products found matching your active filters.",
+    "clearFiltersBtn": "Clear Filters",
+    "filterAndSortTitle": "FILTER & SORT",
+    "viewProductsBtn": "View {count} Products"
+  },
+  "pdpExtra": {
+    "processingUpper": "PROCESSING...",
+    "addingUpper": "ADDING...",
+    "recentlyViewedHeading": "RECENTLY VIEWED",
+    "sizePrefix": "Size",
+    "collectionLabel": "Collection",
+    "silhouetteLabel": "Silhouette",
+    "trainingActivityLabel": "Training Activity",
+    "euShippingTitle": "EU Standard & Express",
+    "exchangesTitle": "30-Day Exchanges",
+    "exchangesDesc": "Unworn items with original tags attached can be returned or exchanged for another size within 30 days.",
+    "fastFulfillmentTitle": "Fast EU Fulfillment",
+    "fastFulfillmentDesc": "Orders placed before 15:00 EET ship same business day with tracked delivery.",
+    "metrics": {
+      "quality": "Quality",
+      "value": "Value",
+      "comfort": "Comfort",
+      "sizing": "Sizing",
+      "length": "Length"
+    },
+    "filterLabels": {
+      "rating": "Rating",
+      "allRatings": "All Ratings",
+      "starsSuffix": "Stars",
+      "activity": "Activity",
+      "allActivities": "All Activities",
+      "age": "Age",
+      "allAges": "All Ages",
+      "frequency": "Workout Frequency",
+      "allFrequencies": "All Frequencies",
+      "height": "Height",
+      "allHeights": "All Heights",
+      "noMatchingReviews": "No reviews match your current filters."
+    },
+    "reviewerMeta": {
+      "age": "Age:",
+      "height": "Height:",
+      "bodyType": "Body Type:",
+      "activity": "Activity:",
+      "frequency": "Workout Frequency:",
+      "usualSize": "Usual Size:"
+    },
+    "sizeGuideHeaders": {
+      "size": "Size",
+      "chest": "Chest",
+      "waist": "Waist",
+      "hip": "Hip"
+    },
+    "noSizeSelected": "Please select a size"
+  },
+  "storeExtra": {
+    "promoEnterCode": "Please enter a promo code.",
+    "promoInvalid": "Invalid promo code. Try GYMFRESH10, WELCOME20, or FREESHIP.",
+    "promoMinOrder": "Minimum order of {amount} required for {code}.",
+    "promoAppliedTitle": "Promo code applied",
+    "wishlistRemoved": "Removed from wishlist",
+    "wishlistSaved": "Saved to wishlist",
+    "promoScopeMismatch": "Code {code} applies only to {target} items.",
+    "promoExpired": "Promo code {code} has expired.",
+    "coinsEarnedTitle": "+{coins} Loyalty Coins earned",
+    "coinsEarnedSub": "Added to your Coins wallet after order completion.",
+    "promoCreatedTitle": "Custom promo code created",
+    "promoRedeemedTitle": "Reward voucher unlocked"
+  },
+  "announcement": {
+    "ariaLabel": "Store announcements",
+    "pauseAria": "Pause announcement rotation",
+    "playAria": "Start announcement rotation",
+    "messages": [
+      "FREE SHIPPING AND RETURNS OVER {amount}",
+      "GET 10% OFF YOUR ORDER WITH CODE GYMFRESH10",
+      "NEW SOFTSENSE™ & VENGEANCE DROPS NOW LIVE",
+      "UP TO 30% OFF SELECTED TRAINING ESSENTIALS",
+      "30-DAY HASSLE-FREE RETURNS & SIZE EXCHANGES"
+    ]
+  },
+  "hero": {
+    "headlineLine1": "TRAIN HARDER",
+    "headlineLine2": "NO COMPROMISE",
+    "leadStatement": "Gymfresh makes engineered training apparel. Seamless leggings, sculpted bras, and performance sets built to stay locked in through every rep.",
+    "highlights": [
+      "High quality and durable craftsmanship",
+      "Breathable fabric with odor control",
+      "Versatile athletic fit"
+    ],
+    "secondaryCta": "New Arrivals",
+    "brandStoryLink": "About Gymfresh"
+  },
+  "couponsDrawer": {
+    "headerAria": "Open coupons and promo codes",
+    "title": "Coupons",
+    "closeAria": "Close coupons drawer",
+    "backAria": "Back",
+    "heroTitle": "Enjoy coupons curated especially for you!",
+    "heroSubtitle": "Grab the best prices: use any active coupon at checkout for bigger savings on your order.",
+    "yourCouponsHeading": "Your coupons",
+    "createBtn": "+ Create Promo Code",
+    "cancelCreateBtn": "Cancel",
+    "builderTitle": "Create Custom Promo Code",
+    "codeLabel": "Promo Code",
+    "codePlaceholder": "e.g. SUMMER25",
+    "typeLabel": "Discount Type",
+    "typePercentage": "Percentage (%)",
+    "typeFixed": "Fixed Amount",
+    "typeFreeShipping": "Free Shipping",
+    "valueLabel": "Discount Value",
+    "minOrderLabel": "Minimum Spend (EUR base)",
+    "minOrderPlaceholder": "0 (optional)",
+    "validDaysLabel": "Valid For (Days)",
+    "scopeLabel": "Applies To",
+    "scopeAll": "Entire Order",
+    "scopeCategory": "Specific Category",
+    "scopeBrand": "Specific Brand / Collection",
+    "scopeProduct": "Specific Product",
+    "scopeTargetLabel": "Select Target",
+    "saveBtn": "Save Promo Code",
+    "errEmptyCode": "Enter a promo code name (e.g. VIP20).",
+    "errInvalidValue": "Enter a valid discount greater than 0.",
+    "errPercentRange": "Percentage discount must be between 1% and 95%.",
+    "errDuplicateCode": "A promo code with this name already exists.",
+    "dayShort": "D",
+    "hourShort": "H",
+    "minShort": "M",
+    "freeShippingShort": "FREE SHIP",
+    "allItemsBadge": "All Items",
+    "customBadge": "Custom",
+    "rewardBadge": "Coin Reward",
+    "minOrderHint": "Min. spend {amount}",
+    "applyBtn": "Apply",
+    "appliedBtn": "Applied",
+    "copyBtn": "Copy",
+    "copiedBtn": "Copied",
+    "deleteAria": "Delete custom promo code",
+    "emptyHeading": "No active coupons yet",
+    "emptySub": "Create a custom promo code above or redeem Loyalty Coins in your account.",
+    "cartQuickLink": "View coupons →",
+    "filterAll": "All",
+    "filterTargeted": "Brands & Categories",
+    "filterCustom": "My Codes"
+  },
+  "promosAccount": {
+    "tabLabel": "Promo Codes",
+    "mobileSubtitle": "{count} Coupons",
+    "heading": "Promo Codes",
+    "subheading": "Earn 1 Coin per 1€ base value on every order and unlock exclusive vouchers.",
+    "balanceLabel": "Your Coins Balance",
+    "nextTierLabel": "{remaining} more Coins for {pct}% off voucher",
+    "maxTierReached": "Enough Coins to unlock the top {pct}% voucher!",
+    "redeemHeading": "Redeem Coins for Promo Codes",
+    "redeemSubheading": "Converted vouchers appear automatically in your Coupons drawer and checkout.",
+    "redeemCta": "Redeem {coins} Coins",
+    "notEnoughCoins": "Need {coins} Coins",
+    "rewardLabel": "{pct}% Off Order",
+    "rewardMinOrder": "Min. order {amount}",
+    "rewardNoMin": "No minimum spend",
+    "myCouponsHeading": "Active & Custom Promo Codes",
+    "openDrawerCta": "View Coupons",
+    "historyHeading": "Coins Activity",
+    "historyEmpty": "No coin transactions yet. Complete an order to earn your first Coins.",
+    "coinsUnit": "Coins"
+  },
+  "pdpCoupon": {
+    "timeRemaining": "Time left",
+    "secShort": "s",
+    "couponTag": "COUPON",
+    "vatIncluded": "incl. VAT",
+    "yourCouponsTab": "Your Coupons",
+    "saveUpTo": "SAVE UP TO {pct}%",
+    "addCouponAction": "Add coupon",
+    "couponActiveAction": "Coupon active",
+    "closeAction": "Close",
+    "originalLabel": "Original:",
+    "withoutCouponLabel": "Lowest recent price:",
+    "removedCouponNotice": "Coupon removed",
+    "appliedCouponNotice": "Coupon applied",
+    "voucherTag": "VOUCHER",
+    "termsTemplate": "Valid once until {date} 23:59. The coupon must be activated on the product before adding it to your bag. Applicable to selected products only. Cannot be combined with other discounts or vouchers and is not valid on DEAL items."
+  },
+  "notificationsCenter": {
+    "title": "Updates",
+    "closeAria": "Close updates",
+    "backAria": "Back",
+    "toCouponsAria": "Go to coupons",
+    "today": "Today",
+    "yesterday": "Yesterday",
+    "daysAgo": "{days} days ago",
+    "tagLowStock": "Almost sold out!",
+    "tagCartReminder": "Bag reminder",
+    "tagForYou": "Picked for you",
+    "tagNewDrop": "Style update",
+    "wishlistHeadline": "Items in your wishlist are selling fast!",
+    "wishlistSub": "From {count} saved item(s) in your wishlist, only a few sizes remain in stock.",
+    "cartHeadline": "Ready to complete your look?",
+    "cartSub": "\"{title}\" is still waiting in your bag — grab your size before it sells out.",
+    "featuredHeadline": "Updates from your favorites:",
+    "featuredSub": "{title} is trending right now — explore available colors and compression fits.",
+    "collectionHeadline": "A collection worth exploring:",
+    "collectionSub": "Take a fresh look at the latest pieces from {collection}.",
+    "editorialNews": [
+      {
+        "tag": "New capsule drop",
+        "daysAgo": 8,
+        "headline": "SoftSense™ Espresso Drop is Live",
+        "body": "Brushed second-skin leggings, long sleeves, and sculpted bras in rich espresso tones."
+      },
+      {
+        "tag": "Athlete testing lab",
+        "daysAgo": 10,
+        "headline": "Tested for 100 Hours Under Heavy Load",
+        "body": "Every new seamless knit passes squat-opacity and wash-recovery checks before hitting the shop."
+      },
+      {
+        "tag": "Men's essentials",
+        "daysAgo": 12,
+        "headline": "300 GSM Heavy Cotton Tees Restocked",
+        "body": "Boxy drop-shoulder silhouettes and raw-hem training tops back in all core sizes."
+      },
+      {
+        "tag": "Member benefits",
+        "daysAgo": 14,
+        "headline": "Free Express Shipping Over 75.00€",
+        "body": "Qualify automatically at checkout with 30-day free EU size exchanges on every order."
+      }
+    ]
+  },
+  "liteBanner": {
+    "eyebrow": "COMPLETE E-COMMERCE EDITION",
+    "title": "GYMFRESH PRO TEMPLATE",
+    "description": "Unlock the full multi-page storefront: filterable /shop catalog, variant product pages, slide-out bag, multi-step EUR checkout, customer account portal, About/FAQ/Contact pages, and WCAG Accessibility Menu.",
+    "cta": "Get GYMFRESH Pro",
+    "proOnlyTitle": "Included in GYMFRESH Pro",
+    "proOnlyBody": "Full catalog pages, shopping bag, EUR checkout, and account flows are included in GYMFRESH Pro.",
+    "archesAlt": [
+      "Seamless athletic drop showcase",
+      "Compression activewear collection",
+      "Training outerwear showcase"
+    ],
+    "navFeatured": "Featured",
+    "navCollections": "Collections",
+    "navTrending": "Trending",
+    "navPro": "Pro Edition",
+    "tabLabel": "GYMFRESH PRO",
+    "closeBannerAria": "Minimize Pro banner",
+    "openBannerAria": "Expand GYMFRESH Pro banner"
+  }
+}

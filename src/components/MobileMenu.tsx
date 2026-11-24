@@ -350,21 +350,21 @@ export const MobileMenu: React.FC<MobileMenuProps> = ({ isOpen, onClose }) => {
       role="dialog"
       aria-modal="true"
       aria-label="Navigation Menu"
-      className="fixed top-[150px] md:top-[155px] inset-x-0 bottom-0 z-40 flex font-['Nunito',sans-serif]"
+      className="fixed inset-0 z-50 flex font-['Nunito',sans-serif]"
     >
       {/* Backdrop with blur matching CartDrawer */}
       <div
         data-dialog-backdrop={isActive ? 'true' : undefined}
-        className={`fixed top-[150px] md:top-[155px] inset-x-0 bottom-0 bg-black/60 backdrop-blur-xs transition-opacity duration-300 ease-in-out ${isActive ? 'opacity-100' : 'opacity-0'
+        className={`fixed inset-0 bg-black/60 backdrop-blur-xs transition-opacity duration-300 ease-in-out ${isActive ? 'opacity-100' : 'opacity-0'
           }`}
         onClick={onClose}
         aria-hidden="true"
       />
 
-      {/* Left slide-in drawer below header */}
+      {/* Left slide-in drawer: full-screen on mobile, spacious on tablet/foldable, half-width on desktop */}
       <div
         data-dialog-panel="true"
-        className={`relative w-full sm:w-[82vw] sm:max-w-[640px] lg:w-[680px] xl:w-1/2 xl:max-w-[760px] h-[calc(100dvh-150px)] md:h-[calc(100dvh-155px)] bg-white shadow-2xl flex flex-col z-10 transition-transform duration-300 ease-out transform ${isActive ? 'translate-x-0' : '-translate-x-full'
+        className={`relative w-full sm:w-[82vw] sm:max-w-[640px] lg:w-[680px] xl:w-1/2 xl:max-w-[760px] h-[100dvh] bg-white shadow-2xl flex flex-col z-10 transition-transform duration-300 ease-out transform ${isActive ? 'translate-x-0' : '-translate-x-full'
           }`}
       >
         {/* Top Row: Close X on left, Coupons & Profile icons on right */}

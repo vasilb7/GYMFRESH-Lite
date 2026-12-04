@@ -1,5 +1,7 @@
 # GYMFRESH Lite — Athletic E-Commerce Showcase Edition
 
+[![Live Demo](https://img.shields.io/badge/▶_LIVE_DEMO-GYMFRESH_Lite-000000?style=for-the-badge)](https://gymfresh-lite.cardecal.eu)
+
 **Created by Vasil Benkov / VB CREATIVE** · Free Public Showcase Repository
 
 > GYMFRESH Lite demonstrates the core storefront **Header**, interactive multi-section **Landing Page**, responsive **Pro Upgrade Banner**, and **Footer** across **EN / BG / PL** locales.

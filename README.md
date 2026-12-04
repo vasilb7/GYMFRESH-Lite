@@ -4,7 +4,7 @@
 
 **Created by Vasil Benkov / VB CREATIVE** · Free Public Showcase Repository
 
-> GYMFRESH Lite demonstrates the core storefront **Header**, interactive multi-section **Landing Page**, responsive **Pro Upgrade Banner**, and **Footer** across **EN / BG / PL** locales.
+> GYMFRESH Lite demonstrates the core storefront **Header**, interactive multi-section **Landing Page**, and **Footer** across **EN / BG / PL** locales.
 
 ## Included in GYMFRESH Lite
 - Sticky dual-row Store Header + Announcement Bar + Multi-language Slide-Out Menu (`EN` / `BG` / `PL`)
@@ -15,7 +15,7 @@
 - Canvas Crowd Parallax Footer (`Template created by VB CREATIVE`)
 
 ## Exclusive to GYMFRESH Pro
-Upgrade to **[GYMFRESH Pro](https://themes.cardecal.eu/gymfresh)** to unlock:
+Upgrade to **[GYMFRESH Pro](https://themes.cardecal.eu/shop/gymfresh)** to unlock:
 - Full Filterable Catalog (`/shop`) & Variant Product Detail Pages (`/product/[slug]`)
 - Slide-Out Shopping Bag, Quick-Add Modal, Coupons Drawer, Search Modal, and Wishlist
 - Multi-Step EUR (€) Checkout (Stripe, Card, Wallet, Apple Pay, PayPal, COD, Bank Transfer)

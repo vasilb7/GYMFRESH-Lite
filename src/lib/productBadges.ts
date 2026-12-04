@@ -10,6 +10,14 @@ export interface ProductBadgeDescriptor {
   icon?: 'heart' | 'ok';
 }
 
+export interface ProductBadgeLabels {
+  promotion?: string;
+  unisex?: string;
+  premium?: string;
+  favoriteBrands?: string;
+  ourPicks?: string;
+}
+
 const IGNORED_NON_MARKETING_BADGES = new Set([
   'softsense',
   'heavy cotton',
@@ -17,7 +25,7 @@ const IGNORED_NON_MARKETING_BADGES = new Set([
   'made for the studio',
 ]);
 
-function mapMarketingLabel(raw: string): ProductBadgeDescriptor | null {
+function mapMarketingLabel(raw: string, labels?: ProductBadgeLabels): ProductBadgeDescriptor | null {
   const trimmed = raw.trim();
   if (!trimmed) return null;
   const lower = trimmed.toLowerCase();
@@ -29,7 +37,7 @@ function mapMarketingLabel(raw: string): ProductBadgeDescriptor | null {
   if (lower === 'promotion' || lower === 'promo') {
     return {
       id: 'promotion',
-      label: 'PROMOTION',
+      label: labels?.promotion || 'PROMOTION',
       kind: 'promotion',
       tone: 'red',
     };
@@ -38,7 +46,7 @@ function mapMarketingLabel(raw: string): ProductBadgeDescriptor | null {
   if (lower === 'unisex') {
     return {
       id: 'unisex',
-      label: 'Unisex',
+      label: labels?.unisex || 'Unisex',
       kind: 'attribute',
       tone: 'white',
     };
@@ -47,7 +55,7 @@ function mapMarketingLabel(raw: string): ProductBadgeDescriptor | null {
   if (lower === 'premium') {
     return {
       id: 'premium',
-      label: 'Premium',
+      label: labels?.premium || 'Premium',
       kind: 'marketing',
       tone: 'white',
     };
@@ -56,7 +64,7 @@ function mapMarketingLabel(raw: string): ProductBadgeDescriptor | null {
   if (lower === 'favorite brands') {
     return {
       id: 'favorite-brands',
-      label: 'Favorite Brands',
+      label: labels?.favoriteBrands || 'Favorite Brands',
       kind: 'marketing',
       tone: 'white',
       icon: 'heart',
@@ -66,7 +74,7 @@ function mapMarketingLabel(raw: string): ProductBadgeDescriptor | null {
   if (lower === 'our picks') {
     return {
       id: 'our-picks',
-      label: 'Our Picks',
+      label: labels?.ourPicks || 'Our Picks',
       kind: 'marketing',
       tone: 'white',
       icon: 'ok',
@@ -81,7 +89,10 @@ function mapMarketingLabel(raw: string): ProductBadgeDescriptor | null {
   };
 }
 
-export function resolveAllProductBadges(product: Product): ProductBadgeDescriptor[] {
+export function resolveAllProductBadges(
+  product: Product,
+  labels?: ProductBadgeLabels
+): ProductBadgeDescriptor[] {
   const result: ProductBadgeDescriptor[] = [];
   const seen = new Set<string>();
 
@@ -98,7 +109,7 @@ export function resolveAllProductBadges(product: Product): ProductBadgeDescripto
   if (hasDiscount) {
     pushUnique({
       id: 'promotion',
-      label: 'PROMOTION',
+      label: labels?.promotion || 'PROMOTION',
       kind: 'promotion',
       tone: 'red',
     });
@@ -106,10 +117,10 @@ export function resolveAllProductBadges(product: Product): ProductBadgeDescripto
 
   if (product.marketingBadges && product.marketingBadges.length > 0) {
     for (const label of product.marketingBadges) {
-      pushUnique(mapMarketingLabel(label));
+      pushUnique(mapMarketingLabel(label, labels));
     }
   } else if (product.badge && product.badgeType !== 'discount') {
-    pushUnique(mapMarketingLabel(product.badge));
+    pushUnique(mapMarketingLabel(product.badge, labels));
   }
 
   return result;
@@ -118,8 +129,11 @@ export function resolveAllProductBadges(product: Product): ProductBadgeDescripto
 /**
  * PDL / PLP cards only display promotional and marketing badges.
  */
-export function getPdlBadges(product: Product): ProductBadgeDescriptor[] {
-  return resolveAllProductBadges(product).filter(
+export function getPdlBadges(
+  product: Product,
+  labels?: ProductBadgeLabels
+): ProductBadgeDescriptor[] {
+  return resolveAllProductBadges(product, labels).filter(
     (b) => b.kind === 'promotion' || b.kind === 'marketing'
   );
 }
@@ -127,6 +141,9 @@ export function getPdlBadges(product: Product): ProductBadgeDescriptor[] {
 /**
  * PDP first-image badges include promotions, marketing tags, and attributes (e.g. Unisex).
  */
-export function getPdpFirstImageBadges(product: Product): ProductBadgeDescriptor[] {
-  return resolveAllProductBadges(product);
+export function getPdpFirstImageBadges(
+  product: Product,
+  labels?: ProductBadgeLabels
+): ProductBadgeDescriptor[] {
+  return resolveAllProductBadges(product, labels);
 }

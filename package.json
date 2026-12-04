@@ -9,23 +9,36 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "tsc --noEmit"
+    "lint": "tsc --noEmit",
+    "dev:vinext": "vite dev --port 3001",
+    "build:vinext": "vite build",
+    "start:vinext": "vite preview",
+    "deploy:vinext": "vinext-cloudflare deploy"
   },
   "dependencies": {
     "@tailwindcss/postcss": "^4.1.14",
+    "@vinext/cloudflare": "^1.5.0",
     "dotenv": "^17.2.3",
     "lucide-react": "^0.546.0",
     "motion": "^12.23.24",
     "next": "^16.4.6",
     "react": "^19.0.1",
     "react-dom": "^19.0.1",
-    "react-icons": "^5.5.0"
+    "react-icons": "^5.5.0",
+    "react-server-dom-webpack": "^19.3.1",
+    "vinext": "^1.4.7"
   },
   "devDependencies": {
+    "@cloudflare/vite-plugin": "^2.0.0-rc.0",
     "@types/node": "^22.14.0",
     "@types/react": "^19.0.0",
     "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "@vitejs/plugin-rsc": "^0.5.41",
+    "cf": "^1.0.0-rc.7",
     "tailwindcss": "^4.1.14",
-    "typescript": "~5.8.2"
-  }
+    "typescript": "~5.8.2",
+    "vite": "^8.3.0"
+  },
+  "type": "module"
 }

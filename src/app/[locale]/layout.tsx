@@ -13,8 +13,8 @@ import {
   getDictionary,
   isValidLocale,
   LOCALE_CONFIGS,
+  STORE_REGION_COOKIE,
   SUPPORTED_LOCALES,
-  UI_LANG_COOKIE,
 } from '@/lib/i18n';
 
 const nunito = Nunito({
@@ -105,12 +105,11 @@ export default async function LocaleRootLayout({
   }
 
   const cookieStore = await cookies();
-  const rawUiLocale = cookieStore.get(UI_LANG_COOKIE)?.value;
-  const uiLocale = isValidLocale(rawUiLocale) ? rawUiLocale : undefined;
-  const activeLocale = uiLocale ?? locale;
+  const rawRegion = cookieStore.get(STORE_REGION_COOKIE)?.value;
+  const savedRegion = isValidLocale(rawRegion) ? rawRegion : undefined;
 
-  const dict = getDictionary(activeLocale);
-  const cfg = LOCALE_CONFIGS[activeLocale];
+  const dict = getDictionary(locale);
+  const cfg = LOCALE_CONFIGS[locale];
 
   return (
     <html
@@ -123,7 +122,7 @@ export default async function LocaleRootLayout({
         className="min-h-screen bg-white text-black font-sans antialiased"
         suppressHydrationWarning
       >
-        <StoreProvider initialLocale={locale} initialUiLocale={uiLocale}>
+        <StoreProvider initialLocale={locale} initialRegion={savedRegion}>
           <a
             href="#main-content"
             className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[100] focus:bg-black focus:text-white focus:px-4 focus:py-2 focus:text-xs focus:font-bold focus:underline"

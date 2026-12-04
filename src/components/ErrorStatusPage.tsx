@@ -8,8 +8,8 @@ import {
   extractLocaleFromPathname,
   getDictionary,
   isValidLocale,
+  LOCALE_COOKIE,
   LocaleCode,
-  UI_LANG_COOKIE,
 } from '@/lib/i18n';
 
 export type ErrorStatusCode = '400' | '401' | '403' | '429' | '500' | '502' | '503' | '504';
@@ -57,22 +57,21 @@ export function ErrorStatusPage({
   );
 
   useEffect(() => {
-    if (typeof window !== 'undefined') {
-      try {
-        const savedUiLang = window.localStorage.getItem(UI_LANG_COOKIE);
-        if (isValidLocale(savedUiLang)) {
-          setClientLocale(savedUiLang);
-          return;
-        }
-      } catch {}
-    }
     if (isValidLocale(propLocale)) {
       setClientLocale(propLocale);
       return;
     }
     if (typeof window !== 'undefined') {
       const fromPath = extractLocaleFromPathname(window.location.pathname);
-      if (fromPath) setClientLocale(fromPath);
+      if (fromPath) {
+        setClientLocale(fromPath);
+        return;
+      }
+      const match = document.cookie.match(new RegExp(`(?:^|; )${LOCALE_COOKIE}=([^;]*)`));
+      const cookieLocale = match ? decodeURIComponent(match[1]) : null;
+      if (isValidLocale(cookieLocale)) {
+        setClientLocale(cookieLocale);
+      }
     }
   }, [propLocale]);
 

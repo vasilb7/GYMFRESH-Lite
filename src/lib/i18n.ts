@@ -9,7 +9,7 @@ export type Dictionary = typeof en;
 export const SUPPORTED_LOCALES: readonly LocaleCode[] = ['en', 'bg', 'pl'] as const;
 export const DEFAULT_LOCALE: LocaleCode = 'en';
 export const LOCALE_COOKIE = 'gymfresh_locale';
-export const UI_LANG_COOKIE = 'gymfresh_ui_lang';
+export const STORE_REGION_COOKIE = 'gymfresh_region';
 
 export interface LocaleConfig {
   code: LocaleCode;

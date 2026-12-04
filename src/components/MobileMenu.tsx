@@ -372,7 +372,7 @@ export const MobileMenu: React.FC<MobileMenuProps> = ({ isOpen, onClose }) => {
           <button
             type="button"
             onClick={onClose}
-            aria-label="Close menu"
+            aria-label={t.mobileMenu.closeMenu}
             className="min-w-[48px] min-h-[48px] -ml-2 flex items-center justify-center text-black hover:text-zinc-600 transition-colors cursor-pointer focus:outline-none"
           >
             <X size={26} strokeWidth={1.8} />

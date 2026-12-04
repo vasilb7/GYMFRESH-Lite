@@ -90,7 +90,7 @@ export const siteConfig: SiteConfig = {
     tagline: 'HIGH PERFORMANCE ATHLETIC WEAR',
     description:
       'GYMFRESH Lite Showcase — Header, responsive athletic storefront landing experience, and footer by VB CREATIVE.',
-    url: 'https://gymfresh.com',
+    url: 'https://gymfresh-lite.cardecal.eu',
     logo: {
       text: 'GYMFRESH',
       icon: '/assets/icons/svg/logo.svg',

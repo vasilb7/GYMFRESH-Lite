@@ -108,11 +108,11 @@
     },
     "signedOutTitle": "Wylogowano",
     "signedOutBody": "Zostałeś wylogowany ze swojego konta.",
-    "regionCaption": "Region i waluta",
-    "languageCaption": "Język interfejsu"
+    "regionCaption": "Sklep i waluta",
+    "languageCaption": "Język"
   },
   "trust": {
-    "shippingOver": "DOSTAWA OD {amount}",
+    "shippingOver": "DARMOWA DOSTAWA OD {amount}",
     "returns": "30 DNI NA DARMOWY ZWROT",
     "secureCheckout": "BEZPIECZNA PŁATNOŚĆ",
     "happyCustomers": "10M+ ZADOWOLONYCH KLIENTÓW"
@@ -206,6 +206,13 @@
     "defaultBadge": "Nowość",
     "defaultFitPrefix": "Sculpt Fit · ",
     "quickAddTitle": "Szybkie dodawanie — Wybierz rozmiar",
+    "badges": {
+      "promotion": "PROMOCJA",
+      "unisex": "Unisex",
+      "premium": "Premium",
+      "favoriteBrands": "Ulubione marki",
+      "ourPicks": "Nasz wybór"
+    },
     "promoBanners": {
       "drop": {
         "title": "KOLEKCJA HEAVYWEIGHT STREET",
@@ -1471,10 +1478,10 @@
   "liteBanner": {
     "eyebrow": "PEŁNA WERSJA SKLEPU",
     "title": "SZABLON GYMFRESH PRO",
-    "description": "Odblokuj pełny wielostronicowy sklep: katalog /shop z filtrami, strony produktów z wariantami, koszyk, wieloetapową płatność EUR, panel klienta, O nas/FAQ/Kontakt oraz menu dostępności WCAG.",
+    "description": "Odblokuj pełny wielostronicowy sklep: katalog z filtrami, strony produktów z wariantami, koszyk, wieloetapową kasę, panel klienta, strony O nas, FAQ i Kontakt oraz menu dostępności WCAG.",
     "cta": "Kup GYMFRESH Pro",
     "proOnlyTitle": "Dostępne w GYMFRESH Pro",
-    "proOnlyBody": "Pełny katalog, koszyk, płatność EUR oraz panel klienta są dostępne w wersji Pro.",
+    "proOnlyBody": "Pełny katalog, koszyk, kasa oraz panel klienta są dostępne w wersji GYMFRESH Pro.",
     "archesAlt": [
       "Kolekcja bezszwowa na trening",
       "Odzież kompresyjna Gymfresh",

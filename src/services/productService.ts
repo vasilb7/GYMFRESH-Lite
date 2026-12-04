@@ -41,7 +41,7 @@ const DISCOVER_CATEGORY_LOCALIZATIONS: Record<
       title: 'СУИЧЪРИ И ЯКЕТА',
       subtitle: 'Плътни слоеве за загрявка и почивни дни извън залата',
       actionText: 'ВИЖ СУИЧЪРИ',
-      tag: 'ПЛЪТЕН КЛАС',
+      tag: 'ПЛЪТНА МАТЕРИЯ',
     },
     'cat-bras': {
       title: 'СПОРТНИ БЮСТИЕТА',

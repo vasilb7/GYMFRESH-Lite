@@ -9,10 +9,46 @@ import {
 const BOT_UA_RE =
   /googlebot|bingbot|yandex|duckduckbot|baiduspider|applebot|slurp|facebookexternalhit|twitterbot/i;
 
+function detectLocaleFromAcceptLanguage(acceptLangHeader: string | null): LocaleCode | null {
+  if (!acceptLangHeader) return null;
+
+  const parsed = acceptLangHeader
+    .split(',')
+    .map((entry, index) => {
+      const [rawTag, ...params] = entry.trim().toLowerCase().split(';');
+      if (!rawTag || rawTag === '*') return null;
+      let q = 1;
+      for (const param of params) {
+        const [k, v] = param.trim().split('=');
+        if (k === 'q' && v !== undefined) {
+          const num = Number.parseFloat(v);
+          if (!Number.isNaN(num)) q = num;
+        }
+      }
+      return { base: rawTag.split('-')[0], q, index };
+    })
+    .filter((item): item is { base: string; q: number; index: number } => item !== null && item.q > 0)
+    .sort((a, b) => (b.q !== a.q ? b.q - a.q : a.index - b.index));
+
+  if (parsed.length === 0) return null;
+
+  const primary = parsed[0].base;
+  if (primary === 'bg') return 'bg';
+  if (primary === 'pl') return 'pl';
+  return DEFAULT_LOCALE;
+}
+
 function resolvePreferredLocale(request: NextRequest): LocaleCode {
   const cookieLocale = request.cookies.get(LOCALE_COOKIE)?.value?.toLowerCase();
   if (isValidLocale(cookieLocale)) {
     return cookieLocale;
+  }
+
+  const acceptLanguageLocale = detectLocaleFromAcceptLanguage(
+    request.headers.get('accept-language')
+  );
+  if (acceptLanguageLocale) {
+    return acceptLanguageLocale;
   }
 
   const countryHeader = (
@@ -25,11 +61,6 @@ function resolvePreferredLocale(request: NextRequest): LocaleCode {
     .toUpperCase();
   if (countryHeader === 'BG') return 'bg';
   if (countryHeader === 'PL') return 'pl';
-  if (countryHeader === 'US') return 'en';
-
-  const acceptLang = request.headers.get('accept-language')?.toLowerCase() ?? '';
-  if (acceptLang.includes('bg')) return 'bg';
-  if (acceptLang.includes('pl')) return 'pl';
 
   return DEFAULT_LOCALE;
 }

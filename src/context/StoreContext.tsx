@@ -19,10 +19,11 @@ import {
   LOCALE_COOKIE,
   LocaleCode,
   LocaleConfig,
-  UI_LANG_COOKIE,
+  STORE_REGION_COOKIE,
   extractLocaleFromPathname,
   formatMoney,
   getDictionary,
+  isValidLocale,
   localizePath,
 } from '@/lib/i18n';
 
@@ -92,11 +93,11 @@ function writeCookieClient(name: string, value: string, days = 365): void {
 export const StoreProvider: React.FC<{
   children: ReactNode;
   initialLocale?: LocaleCode;
-  initialUiLocale?: LocaleCode;
+  initialRegion?: LocaleCode;
 }> = ({
   children,
   initialLocale = DEFAULT_LOCALE,
-  initialUiLocale,
+  initialRegion,
 }) => {
   const pathname = usePathname();
   const router = useRouter();
@@ -105,13 +106,13 @@ export const StoreProvider: React.FC<{
   const locale: LocaleCode = extractLocaleFromPathname(pathname) ?? initialLocale;
   const localeConfig = LOCALE_CONFIGS[locale];
 
-  const [region, setRegionState] = useState<LocaleCode>(initialUiLocale ?? locale);
+  const [region, setRegionState] = useState<LocaleCode>(initialRegion ?? locale);
   const regionConfig = LOCALE_CONFIGS[region];
 
   useEffect(() => {
-    const savedUiLang = readCookieClient(UI_LANG_COOKIE);
-    if (savedUiLang === 'en' || savedUiLang === 'bg' || savedUiLang === 'pl') {
-      setRegionState(savedUiLang);
+    const savedRegion = readCookieClient(STORE_REGION_COOKIE);
+    if (isValidLocale(savedRegion)) {
+      setRegionState(savedRegion);
     } else {
       setRegionState(locale);
     }
@@ -119,10 +120,10 @@ export const StoreProvider: React.FC<{
 
   const setRegion = useCallback((nextRegion: LocaleCode) => {
     setRegionState(nextRegion);
-    writeCookieClient(UI_LANG_COOKIE, nextRegion);
+    writeCookieClient(STORE_REGION_COOKIE, nextRegion);
   }, []);
 
-  const t = getDictionary(region);
+  const t = getDictionary(locale);
 
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [isProBannerOpen, setIsProBannerOpen] = useState(true);
@@ -174,8 +175,9 @@ export const StoreProvider: React.FC<{
   const setLocale = useCallback(
     (nextLocale: LocaleCode) => {
       writeCookieClient(LOCALE_COOKIE, nextLocale);
-      writeCookieClient(UI_LANG_COOKIE, nextLocale);
-      setRegionState(nextLocale);
+      if (!readCookieClient(STORE_REGION_COOKIE)) {
+        setRegionState(nextLocale);
+      }
       if (nextLocale === locale) return;
       const targetPath = localizePath(pathname || '/', nextLocale);
       const search = typeof window !== 'undefined' ? window.location.search : '';
@@ -196,7 +198,7 @@ export const StoreProvider: React.FC<{
     [locale]
   );
 
-  const formatPrice = useCallback((amountEur: number) => formatMoney(amountEur, locale), [locale]);
+  const formatPrice = useCallback((amountEur: number) => formatMoney(amountEur, region), [region]);
 
   useEffect(() => {
     return () => {

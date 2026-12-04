@@ -65,7 +65,7 @@ export const ProductCard: React.FC<ProductCardProps> = ({
   const hasColor = currentColor.name && currentColor.name !== 'Default';
   const productHref = '#pro-upgrade';
 
-  const pdlBadges = getPdlBadges(product);
+  const pdlBadges = getPdlBadges(product, t.plp.badges);
 
   const formattedPrice = formatPrice(product.price);
   const formattedOriginalPrice = product.originalPrice
@@ -131,8 +131,8 @@ export const ProductCard: React.FC<ProductCardProps> = ({
           aria-pressed={isWishlisted}
           aria-label={
             isWishlisted
-              ? `Remove ${product.title} from wishlist`
-              : `Save ${product.title} to wishlist`
+              ? `${t.common.removeFromWishlist}: ${product.title}`
+              : `${t.common.addToWishlist}: ${product.title}`
           }
           onClick={(e) => {
             e.stopPropagation();
@@ -172,7 +172,7 @@ export const ProductCard: React.FC<ProductCardProps> = ({
               return (
                 <div
                   key={size}
-                  title="Out of stock"
+                  title={t.common.outOfStock}
                   className="relative h-11 sm:h-12 bg-white text-zinc-300 text-xs sm:text-[13px] font-semibold tracking-wider flex items-center justify-center select-none cursor-not-allowed overflow-hidden"
                 >
                   {/* Diagonal slash line matching Image 2 from bottom-left to top-right */}

@@ -22,7 +22,7 @@ function useDialogScrollLock() {
 }
 
 export const ClientOverlays: React.FC = () => {
-  const { isMenuOpen, setIsMenuOpen, toast, hideToast } = useStore();
+  const { isMenuOpen, setIsMenuOpen, toast, hideToast, t } = useStore();
   useDialogScrollLock();
 
   return (
@@ -33,6 +33,7 @@ export const ClientOverlays: React.FC = () => {
         subMessage={toast.subMessage}
         variant={toast.variant}
         onClose={hideToast}
+        closeLabel={t.pdpCoupon.closeAction}
       />
 
       <MobileMenu

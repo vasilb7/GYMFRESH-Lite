@@ -112,7 +112,7 @@
     "languageCaption": "Language"
   },
   "trust": {
-    "shippingOver": "SHIPPING OVER {amount}",
+    "shippingOver": "FREE SHIPPING OVER {amount}",
     "returns": "30 DAY FREE RETURNS",
     "secureCheckout": "SECURE CHECKOUT",
     "happyCustomers": "10M+ HAPPY CUSTOMERS"
@@ -206,6 +206,13 @@
     "defaultBadge": "New Arrival",
     "defaultFitPrefix": "Sculpt Fit · ",
     "quickAddTitle": "Quick Add — Select Size",
+    "badges": {
+      "promotion": "PROMOTION",
+      "unisex": "Unisex",
+      "premium": "Premium",
+      "favoriteBrands": "Favorite Brands",
+      "ourPicks": "Our Picks"
+    },
     "promoBanners": {
       "drop": {
         "title": "HEAVYWEIGHT STREET DROP",
@@ -1471,10 +1478,10 @@
   "liteBanner": {
     "eyebrow": "COMPLETE E-COMMERCE EDITION",
     "title": "GYMFRESH PRO TEMPLATE",
-    "description": "Unlock the full multi-page storefront: filterable /shop catalog, variant product pages, slide-out bag, multi-step EUR checkout, customer account portal, About/FAQ/Contact pages, and WCAG Accessibility Menu.",
+    "description": "Unlock the full multi-page storefront: filterable catalog, variant product pages, slide-out bag, multi-step checkout, customer account portal, About, FAQ & Contact pages, and WCAG Accessibility Menu.",
     "cta": "Get GYMFRESH Pro",
     "proOnlyTitle": "Included in GYMFRESH Pro",
-    "proOnlyBody": "Full catalog pages, shopping bag, EUR checkout, and account flows are included in GYMFRESH Pro.",
+    "proOnlyBody": "Full catalog pages, shopping bag, checkout, and account flows are included in GYMFRESH Pro.",
     "archesAlt": [
       "Seamless athletic drop showcase",
       "Compression activewear collection",

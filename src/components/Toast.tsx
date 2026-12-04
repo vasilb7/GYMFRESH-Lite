@@ -8,6 +8,7 @@ interface ToastProps {
   variant?: 'success' | 'error';
   isVisible: boolean;
   onClose: () => void;
+  closeLabel?: string;
 }
 
 const TOAST_NOISE_DATA_URI =
@@ -19,6 +20,7 @@ export const Toast: React.FC<ToastProps> = ({
   variant = 'success',
   isVisible,
   onClose,
+  closeLabel = 'CLOSE',
 }) => {
   if (!isVisible) return null;
 
@@ -97,10 +99,10 @@ export const Toast: React.FC<ToastProps> = ({
       <button
         type="button"
         onClick={onClose}
-        aria-label="Close notification"
+        aria-label={closeLabel}
         className="relative z-10 shrink-0 px-4 sm:px-5 border-l border-zinc-200/75 text-[11px] font-bold uppercase tracking-[0.08em] text-black cursor-pointer flex items-center justify-center focus:outline-none"
       >
-        CLOSE
+        {closeLabel}
       </button>
     </div>
   );
